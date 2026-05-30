@@ -3,6 +3,7 @@
 import { motion } from 'motion/react';
 import { Building2, TrendingUp, Users, ArrowRight, Calendar } from 'lucide-react';
 import { useState } from 'react';
+import { AnimatedCounter } from '../components/AnimatedCounter';
 
 export function CaseStudiesPage() {
   const [filter, setFilter] = useState('All');
@@ -255,7 +256,7 @@ export function CaseStudiesPage() {
                 className="text-center p-8 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-2xl text-white"
               >
                 <stat.icon className="w-12 h-12 mx-auto mb-4 text-[#d4af37]" />
-                <div className="text-4xl font-bold mb-2">{stat.value}</div>
+                <div className="text-4xl font-bold mb-2"><AnimatedCounter value={stat.value} /></div>
                 <div className="text-gray-300">{stat.label}</div>
               </motion.div>
             ))}

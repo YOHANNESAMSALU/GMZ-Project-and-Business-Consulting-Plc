@@ -1,6 +1,7 @@
 "use client"
 import { motion } from 'motion/react';
 import { Target, Users, Award, TrendingUp, Globe, Heart, Briefcase, GraduationCap } from 'lucide-react';
+import {AnimatedCounter} from '../components/AnimatedCounter';
 
 export function AboutPage() {
   const values = [
@@ -120,7 +121,8 @@ export function AboutPage() {
                   className="p-8 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-2xl text-white text-center"
                 >
                   <achievement.icon className="w-12 h-12 mx-auto mb-4 text-[#d4af37]" />
-                  <div className="text-3xl font-bold mb-2">{achievement.value}</div>
+                  <div className="text-3xl font-bold mb-2">
+                   <AnimatedCounter value={achievement.value}/></div>
                   <div className="text-sm text-gray-300">{achievement.label}</div>
                 </div>
               ))}

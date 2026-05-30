@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 import { ArrowRight, Target, TrendingUp, Users, Award, BarChart3, Shield, ChevronDown, CheckCircle2, Quote, Calendar } from 'lucide-react';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-
+import { AnimatedCounter } from '../components/AnimatedCounter';
 export function HomePage() {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
 
@@ -182,7 +182,7 @@ export function HomePage() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.2 * index, duration: 0.6 }}
                   >
-                    <div className="text-3xl font-bold text-[#d4af37]">{stat.value}</div>
+                    <div className="text-3xl font-bold text-[#d4af37]"><AnimatedCounter value={stat.value} /></div>
                     <div className="text-sm text-gray-400 mt-1">{stat.label}</div>
                   </motion.div>
                 ))}
