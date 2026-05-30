@@ -4,6 +4,7 @@ import { TopBar } from '../components/TopBar.jsx';
 import { Header } from '../components/Header.jsx';
 import { Footer } from '../components/Footer.jsx';
 import { ScrollToTop } from '../components/ScrollToTop.jsx';
+import "leaflet/dist/leaflet.css";
 
 export const metadata = {
   title: 'GMZ Corporate Consulting Website',

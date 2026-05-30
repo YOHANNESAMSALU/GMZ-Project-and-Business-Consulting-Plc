@@ -2,6 +2,12 @@
 import { motion } from 'motion/react';
 import { Phone, Mail, MapPin, Clock, Send, Linkedin, Twitter, Facebook } from 'lucide-react';
 import { useState } from 'react';
+import dynamic from "next/dynamic";
+
+const AddisMap = dynamic(
+  () => import("../components/AddisMap"),
+  { ssr: false }
+);
 
 export function ContactPage() {
   const [formData, setFormData] = useState({
@@ -13,10 +19,11 @@ export function ContactPage() {
     message: '',
   });
 
+ 
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log('Form submitted:', formData);
-    // Handle form submission
+   
   };
 
   const handleChange = (e) => {
@@ -331,26 +338,10 @@ export function ContactPage() {
 
       {/* Map Placeholder */}
       <section className="!py-0">
-        <div className="w-full h-96 bg-gray-200 relative">
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="w-full h-96">
-              <MapPin className="w-16 h-16 text-gray-400 mx-auto mb-4" />
-          
-    <iframe
-      title="Addis Ababa Map"
-      src="https://maps.google.com/maps?q=Addis%20Ababa%2C%20Ethiopia&t=&z=13&ie=UTF8&iwloc=&output=embed"
-      width="100%"
-      height="100%"
-      style={{ border: 0 }}
-      loading="lazy"
-      allowFullScreen
-      referrerPolicy="no-referrer-when-downgrade"
-    />
- 
-            </div>
-          </div>
-        </div>
-      </section>
+  <div className="w-full h-[500px] overflow-hidden rounded-xl">
+    <AddisMap />
+  </div>
+</section>
     </div>
   );
 }
