@@ -30,8 +30,8 @@ export function ContactPage() {
     {
       city: 'Addis Ababa',
       country: 'Ethiopia',
-      address: 'Bole Road,Addis Ababa, Ethiopia',
-      phone: '+251 911 234 567',
+      address: 'Addis Ababa, Ethiopia',
+      phone: '+251930296559',
       email: 'addis@gmzconsulting.com',
       isHeadquarters: true,
     },
@@ -127,7 +127,7 @@ export function ContactPage() {
                         value={formData.phone}
                         onChange={handleChange}
                         className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37] transition-colors"
-                        placeholder="+251 911 234 567"
+                        placeholder="+251930296559"
                       />
                     </div>
                     <div>
@@ -210,7 +210,7 @@ export function ContactPage() {
                     <div>
                       <div className="font-semibold mb-1">Phone</div>
                       <a href="tel:+251911234567" className="text-gray-300 hover:text-[#d4af37] transition-colors">
-                        +251 911 234 567
+                        +251930296559
                       </a>
                     </div>
                   </div>
@@ -221,8 +221,8 @@ export function ContactPage() {
                     </div>
                     <div>
                       <div className="font-semibold mb-1">Email</div>
-                      <a href="mailto:info@gmzconsulting.com" className="text-gray-300 hover:text-[#d4af37] transition-colors">
-                        info@gmzconsulting.com
+                      <a href="mailto: gmzprojectbusinessconsulting@gmail.com" className="text-gray-300 hover:text-[#d4af37] transition-colors">
+                         gmzprojectbusinessconsulting@gmail.com
                       </a>
                     </div>
                   </div>

@@ -87,18 +87,18 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-sm text-gray-400">
                 <MapPin className="w-5 h-5 text-[#d4af37] flex-shrink-0 mt-0.5" />
-                <span>Bole Road, Addis Ababa, Ethiopia</span>
+                <span> Addis Ababa, Ethiopia</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-400">
                 <Phone className="w-5 h-5 text-[#d4af37] flex-shrink-0" />
                 <a href="tel:+251911234567" className="hover:text-[#d4af37] transition-colors">
-                  +251 911 234 567
+                  +251930296559
                 </a>
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-400">
                 <Mail className="w-5 h-5 text-[#d4af37] flex-shrink-0" />
-                <a href="mailto:info@gmzconsulting.com" className="hover:text-[#d4af37] transition-colors">
-                  info@gmzconsulting.com
+                <a href="mailto: gmzprojectbusinessconsulting@gmail.com" className="hover:text-[#d4af37] transition-colors">
+                   gmzprojectbusinessconsulting@gmail.com
                 </a>
               </li>
             </ul>

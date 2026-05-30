@@ -7,11 +7,11 @@ export function TopBar() {
         <div className="flex items-center gap-6">
           <a href="tel:+251911234567" className="flex items-center gap-2 hover:text-[#d4af37] transition-colors">
             <Phone className="w-4 h-4" />
-            <span className="hidden md:inline">+251 911 234 567</span>
+            <span className="hidden md:inline">+251930296559</span>
           </a>
-          <a href="mailto:info@gmzconsulting.com" className="flex items-center gap-2 hover:text-[#d4af37] transition-colors">
+          <a href="mailto: gmzprojectbusinessconsulting@gmail.com" className="flex items-center gap-2 hover:text-[#d4af37] transition-colors">
             <Mail className="w-4 h-4" />
-            <span className="hidden md:inline">info@gmzconsulting.com</span>
+            <span className="hidden md:inline"> gmzprojectbusinessconsulting@gmail.com</span>
           </a>
         </div>
         <div className="flex items-center gap-4">
