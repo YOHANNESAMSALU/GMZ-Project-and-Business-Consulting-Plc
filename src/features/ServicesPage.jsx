@@ -188,8 +188,8 @@ export function ServicesPage() {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="relative py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -204,8 +204,8 @@ export function ServicesPage() {
       </section>
 
       {/* Services Grid */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <div className="space-y-24">
             {services.map((service, index) => (
               <motion.div
@@ -255,7 +255,7 @@ export function ServicesPage() {
                     </div>
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-2 mt-8 px-6 py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all"
+                      className="inline-flex items-center gap-2 mt-8 !px-6 !py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all"
                     >
                       Get Started
                       <ArrowRight className="w-5 h-5" />
@@ -269,8 +269,8 @@ export function ServicesPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-24 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-4xl">
+      <section className="!py-24 bg-gray-50">
+        <div className="container mx-auto !px-4 max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -297,13 +297,13 @@ export function ServicesPage() {
               >
                 <button
                   onClick={() => setExpandedFaq(expandedFaq === index ? null : index)}
-                  className="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
+                  className="w-full !px-6 !py-5 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
                 >
                   <span className="font-semibold text-[#0f1729]">{faq.question}</span>
                   <span className="text-[#d4af37] text-2xl">{expandedFaq === index ? '−' : '+'}</span>
                 </button>
                 {expandedFaq === index && (
-                  <div className="px-6 py-4 bg-gray-50 border-t">
+                  <div className="!px-6 !py-4 bg-gray-50 border-t">
                     <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
                   </div>
                 )}
@@ -314,8 +314,8 @@ export function ServicesPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -330,7 +330,7 @@ export function ServicesPage() {
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1"
+              className="inline-flex items-center gap-2 !px-8 !py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1"
             >
               Schedule a Consultation
               <ArrowRight className="w-5 h-5" />

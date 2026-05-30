@@ -7,7 +7,7 @@ export function Footer() {
 
   return (
     <footer className="bg-[#0f1729] text-white">
-      <div className="container mx-auto px-4 max-w-7xl py-16">
+      <div className="container mx-auto !px-4 max-w-7xl !py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
             <div className="flex items-center gap-3 mb-6">
@@ -109,11 +109,11 @@ export function Footer() {
                 <input
                   type="email"
                   placeholder="Your email"
-                  className="flex-1 px-4 py-2 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-400 text-sm focus:outline-none focus:border-[#d4af37]"
+                  className="flex-1 !px-4 !py-2 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-400 text-sm focus:outline-none focus:border-[#d4af37]"
                 />
                 <button
                   type="submit"
-                  className="px-4 py-2 bg-[#d4af37] rounded-lg hover:bg-[#b8941f] transition-all"
+                  className="!px-4 !py-2 bg-[#d4af37] rounded-lg hover:bg-[#b8941f] transition-all"
                 >
                   <ArrowRight className="w-5 h-5" />
                 </button>

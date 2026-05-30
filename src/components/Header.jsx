@@ -35,7 +35,7 @@ export function Header() {
           : 'bg-white'
       }`}
     >
-      <div className="container mx-auto px-4 max-w-7xl">
+      <div className="container mx-auto !px-4 max-w-7xl">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-3">
             <div className="w-12 h-12 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-lg flex items-center justify-center">
@@ -66,7 +66,7 @@ export function Header() {
           <div className="flex items-center gap-4">
             <Link
               href="/contact"
-              className="hidden md:inline-flex px-6 py-2.5 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+              className="hidden md:inline-flex !px-6 !py-2.5 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
             >
               Book Consultation
             </Link>
@@ -89,13 +89,13 @@ export function Header() {
             exit={{ opacity: 0, height: 0 }}
             className="lg:hidden bg-white border-t overflow-hidden"
           >
-            <nav className="container mx-auto px-4 py-6 flex flex-col gap-4">
+            <nav className="container mx-auto !px-4 !py-6 flex flex-col gap-4">
               {navigation.map((item) => (
                 <Link
                   key={item.path}
                   href={`${item.path}`}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className={`text-base font-medium transition-colors hover:text-[#d4af37] py-2 ${
+                  className={`text-base font-medium transition-colors hover:text-[#d4af37] !py-2 ${
                     pathname === item.path 
                       ? 'text-[#d4af37]'
                       : 'text-[#1a1f36]'
@@ -107,7 +107,7 @@ export function Header() {
               <Link
                 href="/contact"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="inline-flex justify-center px-6 py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all"
+                className="inline-flex justify-center !px-6 !py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all"
               >
                 Book Consultation
               </Link>

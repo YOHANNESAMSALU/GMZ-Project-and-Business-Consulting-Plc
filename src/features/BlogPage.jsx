@@ -114,8 +114,8 @@ export function BlogPage() {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="relative py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -130,8 +130,8 @@ export function BlogPage() {
       </section>
 
       {/* Featured Post */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-16 bg-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -145,14 +145,14 @@ export function BlogPage() {
                 className="w-full h-full object-cover"
               />
               <div className="absolute top-6 left-6">
-                <span className="inline-block px-4 py-2 bg-[#d4af37] text-white rounded-full text-sm font-semibold">
+                <span className="inline-block !px-4 !py-2 bg-[#d4af37] text-white rounded-full text-sm font-semibold">
                   Featured
                 </span>
               </div>
             </div>
 
             <div className="p-8 lg:p-12">
-              <div className="inline-block px-3 py-1 bg-[#0f1729] text-[#d4af37] rounded-full text-sm mb-4">
+              <div className="inline-block !px-3 !py-1 bg-[#0f1729] text-[#d4af37] rounded-full text-sm mb-4">
                 {featuredPost.category}
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-[#0f1729] mb-4">
@@ -172,7 +172,7 @@ export function BlogPage() {
                 </div>
                 <span>{featuredPost.readTime}</span>
               </div>
-              <button className="inline-flex items-center gap-2 px-6 py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all">
+              <button className="inline-flex items-center gap-2 !px-6 !py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all">
                 Read Article
                 <ArrowRight className="w-5 h-5" />
               </button>
@@ -182,8 +182,8 @@ export function BlogPage() {
       </section>
 
       {/* Search and Filter */}
-      <section className="py-8 bg-gray-50 border-y sticky top-20 z-40">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-8 bg-gray-50 border-y sticky top-20 z-40">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
             <div className="relative w-full md:w-96">
               <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" />
@@ -192,7 +192,7 @@ export function BlogPage() {
                 placeholder="Search articles..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-12 pr-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37]"
+                className="w-full pl-12 pr-4 !py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37]"
               />
             </div>
 
@@ -201,7 +201,7 @@ export function BlogPage() {
                 <button
                   key={category}
                   onClick={() => setSelectedCategory(category)}
-                  className={`px-4 py-2 rounded-full text-sm transition-all ${
+                  className={`!px-4 !py-2 rounded-full text-sm transition-all ${
                     selectedCategory === category
                       ? 'bg-[#d4af37] text-white'
                       : 'bg-white text-gray-700 hover:bg-gray-100'
@@ -216,8 +216,8 @@ export function BlogPage() {
       </section>
 
       {/* Blog Grid */}
-      <section className="py-24 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-gray-50">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredPosts.map((post, index) => (
               <motion.article
@@ -236,7 +236,7 @@ export function BlogPage() {
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4">
-                      <span className="inline-block px-3 py-1 bg-[#d4af37] text-white text-xs rounded-full">
+                      <span className="inline-block !px-3 !py-1 bg-[#d4af37] text-white text-xs rounded-full">
                         {post.category}
                       </span>
                     </div>
@@ -272,7 +272,7 @@ export function BlogPage() {
           </div>
 
           {filteredPosts.length === 0 && (
-            <div className="text-center py-16">
+            <div className="text-center !py-16">
               <p className="text-gray-500 text-lg">No articles found matching your search.</p>
             </div>
           )}
@@ -280,8 +280,8 @@ export function BlogPage() {
       </section>
 
       {/* Newsletter */}
-      <section className="py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -298,11 +298,11 @@ export function BlogPage() {
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="flex-1 px-6 py-4 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#d4af37]"
+                className="flex-1 !px-6 !py-4 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#d4af37]"
               />
               <button
                 type="submit"
-                className="px-8 py-4 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all shadow-lg hover:shadow-xl whitespace-nowrap"
+                className="!px-8 !py-4 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all shadow-lg hover:shadow-xl whitespace-nowrap"
               >
                 Subscribe
               </button>

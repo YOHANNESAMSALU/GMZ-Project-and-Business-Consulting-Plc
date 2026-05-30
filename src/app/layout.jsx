@@ -1,8 +1,4 @@
 import "./index.css";
-import "./globals.css";
-import "./fonts.css";
-import "./tailwind.css";
-import "./theme.css";
 
 import { TopBar } from '../components/TopBar.jsx';
 import { Header } from '../components/Header.jsx';
@@ -18,7 +14,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="h-full">
-      <body className="h-full margin-0">
+      <body className="h-full m-0">
         <ScrollToTop />
         <div className="min-h-screen flex flex-col">
           <TopBar />

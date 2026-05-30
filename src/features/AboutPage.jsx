@@ -73,8 +73,8 @@ export function AboutPage() {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="relative py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -89,8 +89,8 @@ export function AboutPage() {
       </section>
 
       {/* Company Story */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
@@ -132,8 +132,8 @@ export function AboutPage() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-24 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-gray-50">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <div className="grid md:grid-cols-2 gap-12">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -166,8 +166,8 @@ export function AboutPage() {
       </section>
 
       {/* Core Values */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -202,8 +202,8 @@ export function AboutPage() {
       </section>
 
       {/* Team */}
-      <section className="py-24 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-gray-50">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -248,8 +248,8 @@ export function AboutPage() {
       </section>
 
       {/* Timeline */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

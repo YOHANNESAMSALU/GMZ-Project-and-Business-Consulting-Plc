@@ -136,8 +136,8 @@ export function CareersPage() {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="relative py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -152,8 +152,8 @@ export function CareersPage() {
       </section>
 
       {/* Culture */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
@@ -194,8 +194,8 @@ export function CareersPage() {
       </section>
 
       {/* Benefits */}
-      <section className="py-24 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-gray-50">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -232,8 +232,8 @@ export function CareersPage() {
       </section>
 
       {/* Open Positions */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-white">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -275,12 +275,12 @@ export function CareersPage() {
                           <Clock className="w-4 h-4 text-[#d4af37]" />
                           <span>{position.type}</span>
                         </div>
-                        <div className="inline-block px-3 py-1 bg-[#d4af37] text-white rounded-full text-xs">
+                        <div className="inline-block !px-3 !py-1 bg-[#d4af37] text-white rounded-full text-xs">
                           {position.experience}
                         </div>
                       </div>
                     </div>
-                    <button className="inline-flex items-center gap-2 px-6 py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all whitespace-nowrap">
+                    <button className="inline-flex items-center gap-2 !px-6 !py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all whitespace-nowrap">
                       Apply Now
                       <ArrowRight className="w-5 h-5" />
                     </button>
@@ -307,8 +307,8 @@ export function CareersPage() {
       </section>
 
       {/* Application CTA */}
-      <section className="py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto px-4 max-w-7xl">
+      <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
+        <div className="container mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -321,7 +321,7 @@ export function CareersPage() {
             <p className="text-xl text-gray-300 mb-10 leading-relaxed">
               We're always looking for talented professionals. Send us your CV and we'll keep you in mind for future opportunities.
             </p>
-            <button className="inline-flex items-center gap-2 px-8 py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
+            <button className="inline-flex items-center gap-2 !px-8 !py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
               Submit Your CV
               <ArrowRight className="w-5 h-5" />
             </button>
