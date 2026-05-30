@@ -34,23 +34,8 @@ export function ContactPage() {
       phone: '+251930296559',
       email: 'addis@gmzconsulting.com',
       isHeadquarters: true,
-    },
-    {
-      city: 'Nairobi',
-      country: 'Kenya',
-      address: 'Westlands, Nairobi, Kenya',
-      phone: '+254 712 345 678',
-      email: 'nairobi@gmzconsulting.com',
-      isHeadquarters: false,
-    },
-    {
-      city: 'Kigali',
-      country: 'Rwanda',
-      address: 'Kigali Heights, Kigali, Rwanda',
-      phone: '+250 788 123 456',
-      email: 'kigali@gmzconsulting.com',
-      isHeadquarters: false,
-    },
+    }
+  
   ];
 
   return (
@@ -298,7 +283,7 @@ export function ContactPage() {
               Our Offices
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We have offices across East Africa to serve you better
+             currently, we have offices in Addis Ababa, Ethiopia, Contact us to find out more about our local teams and how they can support your organization.
             </p>
           </motion.div>
 
@@ -348,9 +333,20 @@ export function ContactPage() {
       <section className="!py-0">
         <div className="w-full h-96 bg-gray-200 relative">
           <div className="absolute inset-0 flex items-center justify-center">
-            <div className="text-center">
+            <div className="w-full h-96">
               <MapPin className="w-16 h-16 text-gray-400 mx-auto mb-4" />
-              <p className="text-gray-500">Interactive Map Would Be Here</p>
+          
+    <iframe
+      title="Addis Ababa Map"
+      src="https://maps.google.com/maps?q=Addis%20Ababa%2C%20Ethiopia&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      width="100%"
+      height="100%"
+      style={{ border: 0 }}
+      loading="lazy"
+      allowFullScreen
+      referrerPolicy="no-referrer-when-downgrade"
+    />
+ 
             </div>
           </div>
         </div>
