@@ -7,10 +7,10 @@ export function Footer() {
 
   return (
     <footer className="bg-[#0f1729] text-white">
-      <div className="container mx-auto !px-4 max-w-7xl !py-16">
+      <div className="container !mx-auto !px-4 max-w-7xl !py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
-            <div className="flex items-center gap-3 mb-6">
+            <div className="flex items-center gap-3 !mb-6">
               <div className="w-12 h-12 bg-gradient-to-br from-[#d4af37] to-[#f0d675] rounded-lg flex items-center justify-center">
                 <span className="text-[#0f1729] font-bold text-xl">GMZ</span>
               </div>
@@ -19,7 +19,7 @@ export function Footer() {
                 <div className="text-xs text-gray-400">Plc</div>
               </div>
             </div>
-            <p className="text-gray-400 text-sm mb-6">
+            <p className="text-gray-400 text-sm !mb-6">
               Transforming organizations through strategic excellence. Your trusted partner in business growth and project success.
             </p>
             <div className="flex gap-4">
@@ -36,7 +36,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-6">Quick Links</h3>
+            <h3 className="font-semibold text-lg !mb-6">Quick Links</h3>
             <ul className="space-y-3">
               {[
                 { name: 'Home', path: '/' },
@@ -59,7 +59,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-6">Services</h3>
+            <h3 className="font-semibold text-lg !mb-6">Services</h3>
             <ul className="space-y-3">
               {[
                 'Strategic Planning',
@@ -83,10 +83,10 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-6">Contact Us</h3>
+            <h3 className="font-semibold text-lg !mb-6">Contact Us</h3>
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-sm text-gray-400">
-                <MapPin className="w-5 h-5 text-[#d4af37] flex-shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#d4af37] flex-shrink-0 !mt-0.5" />
                 <span> Addis Ababa, Ethiopia</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-400">
@@ -103,8 +103,8 @@ export function Footer() {
               </li>
             </ul>
 
-            <div className="mt-6">
-              <h4 className="text-sm font-semibold mb-3">Newsletter</h4>
+            <div className="!mt-6">
+              <h4 className="text-sm font-semibold !mb-3">Newsletter</h4>
               <form className="flex gap-2">
                 <input
                   type="email"
@@ -122,7 +122,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="border-t border-white/10 !mt-12 !pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-gray-400 text-sm">
             &copy; {currentYear} GMZ Project and Business Consulting Plc. All rights reserved.
           </p>

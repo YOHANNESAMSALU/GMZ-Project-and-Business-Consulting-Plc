@@ -193,7 +193,7 @@ function ChartTooltipContent({
                             "w-1": indicator === "line",
                             "w-0 border-[1.5px] border-dashed bg-transparent":
                               indicator === "dashed",
-                            "my-0.5": nestLabel && indicator === "dashed",
+                            "!my-0.5": nestLabel && indicator === "dashed",
                           },
                         )}
                         style={
@@ -253,7 +253,7 @@ function ChartLegendContent({
     <div
       className={cn(
         "flex items-center justify-center gap-4",
-        verticalAlign === "top" ? "pb-3" : "pt-3",
+        verticalAlign === "top" ? "!pb-3" : "!pt-3",
         className,
       )}
     >

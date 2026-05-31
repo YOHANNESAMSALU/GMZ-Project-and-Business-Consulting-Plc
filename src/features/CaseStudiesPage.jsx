@@ -117,13 +117,13 @@ export function CaseStudiesPage() {
     <div className="min-h-screen">
       {/* Hero */}
       <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Case Studies</h1>
+            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Case Studies</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               Real results for real organizations. Explore our portfolio of transformative projects across diverse sectors.
             </p>
@@ -133,7 +133,7 @@ export function CaseStudiesPage() {
 
       {/* Filter */}
       <section className="!py-8 bg-white border-b sticky top-20 z-40">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="flex flex-wrap gap-3 justify-center">
             {categories.map((category) => (
               <button
@@ -154,7 +154,7 @@ export function CaseStudiesPage() {
 
       {/* Case Studies Grid */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="grid gap-12">
             {filteredStudies.map((study, index) => (
               <motion.div
@@ -180,27 +180,27 @@ export function CaseStudiesPage() {
                     </div>
                   </div>
 
-                  <div className="lg:col-span-3 p-8 lg:p-12">
-                    <h2 className="text-3xl font-bold text-[#0f1729] mb-4">{study.title}</h2>
-                    <div className="text-[#d4af37] font-semibold mb-6">{study.client}</div>
+                  <div className="lg:col-span-3 !p-8 lg:!p-12">
+                    <h2 className="text-3xl font-bold text-[#0f1729] !mb-4">{study.title}</h2>
+                    <div className="text-[#d4af37] font-semibold !mb-6">{study.client}</div>
 
-                    <div className="space-y-6 mb-8">
+                    <div className="space-y-6 !mb-8">
                       <div>
-                        <h3 className="font-semibold text-[#0f1729] mb-2">Challenge</h3>
+                        <h3 className="font-semibold text-[#0f1729] !mb-2">Challenge</h3>
                         <p className="text-gray-700">{study.challenge}</p>
                       </div>
 
                       <div>
-                        <h3 className="font-semibold text-[#0f1729] mb-2">Solution</h3>
+                        <h3 className="font-semibold text-[#0f1729] !mb-2">Solution</h3>
                         <p className="text-gray-700">{study.solution}</p>
                       </div>
 
                       <div>
-                        <h3 className="font-semibold text-[#0f1729] mb-3">Results</h3>
+                        <h3 className="font-semibold text-[#0f1729] !mb-3">Results</h3>
                         <div className="grid md:grid-cols-2 gap-3">
                           {study.results.map((result, i) => (
                             <div key={i} className="flex items-start gap-2">
-                              <TrendingUp className="w-5 h-5 text-[#d4af37] flex-shrink-0 mt-0.5" />
+                              <TrendingUp className="w-5 h-5 text-[#d4af37] flex-shrink-0 !mt-0.5" />
                               <span className="text-gray-700">{result}</span>
                             </div>
                           ))}
@@ -228,14 +228,14 @@ export function CaseStudiesPage() {
 
       {/* Stats */}
       <section className="!py-24 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Our Impact in Numbers
             </h2>
           </motion.div>
@@ -253,10 +253,10 @@ export function CaseStudiesPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="text-center p-8 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-2xl text-white"
+                className="text-center !p-8 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-2xl text-white"
               >
-                <stat.icon className="w-12 h-12 mx-auto mb-4 text-[#d4af37]" />
-                <div className="text-4xl font-bold mb-2"><AnimatedCounter value={stat.value} /></div>
+                <stat.icon className="w-12 h-12 !mx-auto !mb-4 text-[#d4af37]" />
+                <div className="text-4xl font-bold !mb-2"><AnimatedCounter value={stat.value} /></div>
                 <div className="text-gray-300">{stat.label}</div>
               </motion.div>
             ))}
@@ -266,17 +266,17 @@ export function CaseStudiesPage() {
 
       {/* CTA */}
       <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-white !mb-6">
               Ready to Write Your Success Story?
             </h2>
-            <p className="text-xl text-gray-300 mb-10 leading-relaxed">
+            <p className="text-xl text-gray-300 !mb-10 leading-relaxed">
               Let's discuss how we can help you achieve similar transformative results
             </p>
             <a

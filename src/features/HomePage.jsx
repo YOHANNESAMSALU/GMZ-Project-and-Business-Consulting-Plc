@@ -6,7 +6,6 @@ import { useEffect, useState } from 'react';
 import { AnimatedCounter } from '../components/AnimatedCounter';
 export function HomePage() {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
-
   const services = [
     {
       icon: Target,
@@ -142,19 +141,19 @@ export function HomePage() {
           <div className="absolute bottom-20 right-20 w-96 h-96 bg-blue-500 rounded-full blur-3xl animate-pulse delay-1000"></div>
         </div>
 
-        <div className="container mx-auto !px-4 max-w-7xl relative z-10">
+        <div className="container !mx-auto !px-4 max-w-7xl relative z-10">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white !mb-6 leading-tight">
                 Transform Your
                 <span className="text-[#d4af37] block">Business Vision</span>
                 Into Reality
               </h1>
-              <p className="text-xl text-gray-300 mb-8 leading-relaxed">
+              <p className="text-base sm:text-lg md:text-xl text-gray-300 !mb-8 leading-relaxed max-w-2xl">
                 Strategic consulting excellence for NGOs, government organizations, and private enterprises.
                 We deliver sustainable growth through data-driven insights and innovative solutions.
               </p>
@@ -175,7 +174,7 @@ export function HomePage() {
                 </Link>
               </div>
 
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 !mt-12">
                 {stats.map((stat, index) => (
                   <motion.div
                     key={index}
@@ -184,7 +183,7 @@ export function HomePage() {
                     transition={{ delay: 0.2 * index, duration: 0.6 }}
                   >
                     <div className="text-3xl font-bold text-[#d4af37]"><AnimatedCounter value={stat.value} /></div>
-                    <div className="text-sm text-gray-400 mt-1">{stat.label}</div>
+                    <div className="text-sm text-gray-400 !mt-1">{stat.label}</div>
                   </motion.div>
                 ))}
               </div>
@@ -215,8 +214,8 @@ export function HomePage() {
 
       {/* Trusted Partners */}
       <section className="!py-16 bg-white border-b">
-        <div className="container mx-auto !px-4 max-w-7xl">
-          <h3 className="text-center text-sm uppercase tracking-wider text-gray-500 mb-8">
+        <div className="container !mx-auto !px-4 max-w-7xl">
+          <h3 className="text-center text-sm uppercase tracking-wider text-gray-500 !mb-8">
             Trusted by Leading Organizations
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
@@ -233,17 +232,17 @@ export function HomePage() {
 
       {/* Services Section */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16 !mx-auto "
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Our Services
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl !mx-auto !pb-4">
               Comprehensive consulting solutions designed to drive organizational excellence and sustainable growth
             </p>
           </motion.div>
@@ -258,15 +257,15 @@ export function HomePage() {
                 transition={{ delay: index * 0.1 }}
                 className="group"
               >
-                <div className="h-full p-8 bg-white rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-[#d4af37] hover:-translate-y-2">
-                  <div className="w-16 h-16 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <div className="h-full !p-8 bg-white rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-[#d4af37] hover:-translate-y-2">
+                  <div className="w-16 h-16 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-xl flex items-center justify-center !mb-6 group-hover:scale-110 transition-transform">
                     <service.icon className="w-8 h-8 text-[#d4af37]" />
                   </div>
-                  <h3 className="text-xl font-bold text-[#0f1729] mb-3">{service.title}</h3>
+                  <h3 className="text-xl font-bold text-[#0f1729] !mb-3">{service.title}</h3>
                   <p className="text-gray-600 leading-relaxed">{service.description}</p>
                   <Link
                     href="/services"
-                    className="inline-flex items-center gap-2 text-[#d4af37] mt-4 group-hover:gap-3 transition-all"
+                    className="inline-flex items-center gap-2 text-[#d4af37] !mt-4 group-hover:gap-3 transition-all"
                   >
                     Learn more
                     <ArrowRight className="w-4 h-4" />
@@ -280,17 +279,17 @@ export function HomePage() {
 
       {/* Why Choose Us */}
       <section className="!py-24 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-6">
+              <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-6">
                 Why Choose GMZ Consulting
               </h2>
-              <p className="text-xl text-gray-600 mb-8">
+              <p className="text-xl text-gray-600 !mb-8">
                 We combine deep industry expertise with innovative methodologies to deliver exceptional results for our clients.
               </p>
               <div className="space-y-6">
@@ -302,9 +301,9 @@ export function HomePage() {
                   { title: 'NGO & Government Expertise', desc: 'Specialized knowledge in public and non-profit sectors' },
                 ].map((item, index) => (
                   <div key={index} className="flex gap-4">
-                    <CheckCircle2 className="w-6 h-6 text-[#d4af37] flex-shrink-0 mt-1" />
+                    <CheckCircle2 className="w-6 h-6 text-[#d4af37] flex-shrink-0 !mt-1" />
                     <div>
-                      <h4 className="font-semibold text-[#0f1729] mb-1">{item.title}</h4>
+                      <h4 className="font-semibold text-[#0f1729] !mb-1">{item.title}</h4>
                       <p className="text-gray-600">{item.desc}</p>
                     </div>
                   </div>
@@ -329,17 +328,17 @@ export function HomePage() {
 
       {/* Case Studies */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Success Stories
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
               Real results for real organizations. Explore our portfolio of transformative projects.
             </p>
           </motion.div>
@@ -352,7 +351,7 @@ export function HomePage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="group cursor-pointer"
+                className="group cursor-pointer !p-4 !my-4"
               >
                 <div className="relative overflow-hidden rounded-2xl shadow-lg">
                   <img
@@ -361,11 +360,11 @@ export function HomePage() {
                     className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0f1729] via-[#0f1729]/50 to-transparent"></div>
-                  <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
-                    <div className="inline-block !px-3 !py-1 bg-[#d4af37] rounded-full text-xs mb-3">
+                  <div className="absolute bottom-0 left-0 right-0 !p-6 text-white">
+                    <div className="inline-block !px-3 !py-1 bg-[#d4af37] rounded-full text-xs !mb-3">
                       {study.industry}
                     </div>
-                    <h3 className="text-xl font-bold mb-2">{study.title}</h3>
+                    <h3 className="text-xl font-bold !mb-2">{study.title}</h3>
                     <p className="text-[#d4af37] font-semibold">{study.result}</p>
                   </div>
                 </div>
@@ -373,7 +372,7 @@ export function HomePage() {
             ))}
           </div>
 
-          <div className="text-center mt-12">
+          <div className="text-center !mt-12">
             <Link
               href="/case-studies"
               className="inline-flex items-center gap-2 !px-8 !py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-lg hover:shadow-xl"
@@ -387,17 +386,17 @@ export function HomePage() {
 
       {/* Process Timeline */}
       <section className="!py-24 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Our Process
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
               A proven methodology that delivers consistent, measurable results
             </p>
           </motion.div>
@@ -416,11 +415,11 @@ export function HomePage() {
                   className="relative"
                 >
                   <div className="flex flex-col items-center text-center">
-                    <div className="relative w-20 h-20 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-full flex items-center justify-center mb-4 shadow-xl">
+                    <div className="relative w-20 h-20 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-full flex items-center justify-center !mb-4 shadow-xl">
                       <span className="text-3xl font-bold text-[#d4af37]">{step.number}</span>
                       <div className="absolute -inset-2 border-2 border-[#d4af37]/30 rounded-full"></div>
                     </div>
-                    <h3 className="text-xl font-bold text-[#0f1729] mb-2">{step.title}</h3>
+                    <h3 className="text-xl font-bold text-[#0f1729] !mb-2">{step.title}</h3>
                     <p className="text-gray-600 text-sm">{step.description}</p>
                   </div>
                 </motion.div>
@@ -432,25 +431,25 @@ export function HomePage() {
 
       {/* Testimonials */}
       <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-white !mb-4">
               Client Testimonials
             </h2>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-300 max-w-3xl !mx-auto">
               Hear from organizations we've helped transform
             </p>
           </motion.div>
 
-          <div className="max-w-4xl mx-auto">
-            <div className="relative bg-white/10 backdrop-blur-lg rounded-3xl p-12 border border-white/20">
-              <Quote className="w-16 h-16 text-[#d4af37] mb-6" />
-              <p className="text-2xl text-white mb-8 leading-relaxed">
+          <div className="max-w-4xl !mx-auto">
+            <div className="relative bg-white/10 backdrop-blur-lg rounded-3xl !p-12 border border-white/20">
+              <Quote className="w-16 h-16 text-[#d4af37] !mb-6" />
+              <p className="text-2xl text-white !mb-8 leading-relaxed">
                 {testimonials[activeTestimonial].quote}
               </p>
               <div className="flex items-center gap-4">
@@ -467,7 +466,7 @@ export function HomePage() {
                 </div>
               </div>
 
-              <div className="flex gap-2 mt-8 justify-center">
+              <div className="flex gap-2 !mt-8 justify-center">
                 {testimonials.map((_, index) => (
                   <button
                     key={index}
@@ -485,17 +484,17 @@ export function HomePage() {
 
       {/* Blog Preview */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Latest Insights
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
               Expert perspectives on business strategy, organizational development, and industry trends
             </p>
           </motion.div>
@@ -523,15 +522,15 @@ export function HomePage() {
                       </span>
                     </div>
                   </div>
-                  <div className="p-6">
-                    <div className="flex items-center gap-2 text-sm text-gray-500 mb-3">
+                  <div className="!p-6">
+                    <div className="flex items-center gap-2 text-sm text-gray-500 !mb-3">
                       <Calendar className="w-4 h-4" />
                       <span>{post.date}</span>
                     </div>
-                    <h3 className="text-xl font-bold text-[#0f1729] mb-3 group-hover:text-[#d4af37] transition-colors">
+                    <h3 className="text-xl font-bold text-[#0f1729] !mb-3 group-hover:text-[#d4af37] transition-colors">
                       {post.title}
                     </h3>
-                    <p className="text-gray-600 mb-4">{post.excerpt}</p>
+                    <p className="text-gray-600 !mb-4">{post.excerpt}</p>
                     <Link
                       href="/blog"
                       className="inline-flex items-center gap-2 text-[#d4af37] group-hover:gap-3 transition-all"
@@ -545,7 +544,7 @@ export function HomePage() {
             ))}
           </div>
 
-          <div className="text-center mt-12">
+          <div className="text-center !mt-12">
             <Link
               href="/blog"
               className="inline-flex items-center gap-2 !px-8 !py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-lg hover:shadow-xl"
@@ -564,17 +563,17 @@ export function HomePage() {
           <div className="absolute bottom-0 right-0 w-96 h-96 bg-blue-500 rounded-full blur-3xl"></div>
         </div>
 
-        <div className="container mx-auto !px-4 max-w-7xl relative z-10">
+        <div className="container !mx-auto !px-4 max-w-7xl relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-white !mb-6">
               Ready to Transform Your Organization?
             </h2>
-            <p className="text-xl text-gray-300 mb-10 leading-relaxed">
+            <p className="text-xl text-gray-300 !mb-10 leading-relaxed">
               Let's discuss how our strategic consulting services can help you achieve your business objectives
               and drive sustainable growth.
             </p>

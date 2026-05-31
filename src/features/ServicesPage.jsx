@@ -189,13 +189,13 @@ export function ServicesPage() {
     <div className="min-h-screen">
       {/* Hero */}
       <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Our Services</h1>
+            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Our Services</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               Comprehensive consulting solutions designed to drive organizational excellence and sustainable growth across all sectors
             </p>
@@ -205,7 +205,7 @@ export function ServicesPage() {
 
       {/* Services Grid */}
       <section className="!py-24 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="space-y-24">
             {services.map((service, index) => (
               <motion.div
@@ -219,19 +219,19 @@ export function ServicesPage() {
                 }`}
               >
                 <div className={index % 2 === 1 ? 'lg:order-2' : ''}>
-                  <div className="w-20 h-20 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-2xl flex items-center justify-center mb-6">
+                  <div className="w-20 h-20 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-2xl flex items-center justify-center !mb-6">
                     <service.icon className="w-10 h-10 text-[#d4af37]" />
                   </div>
-                  <h2 className="text-3xl font-bold text-[#0f1729] mb-4">{service.title}</h2>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed">{service.details}</p>
+                  <h2 className="text-3xl font-bold text-[#0f1729] !mb-4">{service.title}</h2>
+                  <p className="text-lg text-gray-700 !mb-6 leading-relaxed">{service.details}</p>
 
                   <div className="space-y-6">
                     <div>
-                      <h3 className="font-semibold text-[#0f1729] mb-3">Our Process</h3>
+                      <h3 className="font-semibold text-[#0f1729] !mb-3">Our Process</h3>
                       <ul className="space-y-2">
                         {service.process.map((step, i) => (
                           <li key={i} className="flex items-start gap-2 text-gray-700">
-                            <CheckCircle2 className="w-5 h-5 text-[#d4af37] flex-shrink-0 mt-0.5" />
+                            <CheckCircle2 className="w-5 h-5 text-[#d4af37] flex-shrink-0 !mt-0.5" />
                             <span>{step}</span>
                           </li>
                         ))}
@@ -241,21 +241,21 @@ export function ServicesPage() {
                 </div>
 
                 <div className={index % 2 === 1 ? 'lg:order-1' : ''}>
-                  <div className="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 shadow-xl border border-gray-100">
-                    <h3 className="text-xl font-bold text-[#0f1729] mb-6">Key Benefits</h3>
+                  <div className="bg-gradient-to-br from-gray-50 to-white rounded-3xl !p-8 shadow-xl border border-gray-100">
+                    <h3 className="text-xl font-bold text-[#0f1729] !mb-6">Key Benefits</h3>
                     <div className="space-y-4">
                       {service.benefits.map((benefit, i) => (
                         <div key={i} className="flex items-start gap-3">
                           <div className="w-8 h-8 bg-[#d4af37] rounded-lg flex items-center justify-center flex-shrink-0">
                             <CheckCircle2 className="w-5 h-5 text-white" />
                           </div>
-                          <span className="text-gray-700 mt-1">{benefit}</span>
+                          <span className="text-gray-700 !mt-1">{benefit}</span>
                         </div>
                       ))}
                     </div>
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-2 mt-8 !px-6 !py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all"
+                      className="inline-flex items-center gap-2 !mt-8 !px-6 !py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all"
                     >
                       Get Started
                       <ArrowRight className="w-5 h-5" />
@@ -270,14 +270,14 @@ export function ServicesPage() {
 
       {/* FAQ */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-4xl">
+        <div className="container !mx-auto !px-4 max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Frequently Asked Questions
             </h2>
             <p className="text-xl text-gray-600">
@@ -315,17 +315,17 @@ export function ServicesPage() {
 
       {/* CTA */}
       <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-white !mb-6">
               Ready to Get Started?
             </h2>
-            <p className="text-xl text-gray-300 mb-10 leading-relaxed">
+            <p className="text-xl text-gray-300 !mb-10 leading-relaxed">
               Let's discuss how our consulting services can help you achieve your strategic objectives
             </p>
             <Link

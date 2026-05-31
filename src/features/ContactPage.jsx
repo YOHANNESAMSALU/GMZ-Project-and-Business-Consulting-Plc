@@ -48,15 +48,15 @@ export function ContactPage() {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+      <section className="relative !py-20 sm:!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Get In Touch</h1>
-            <p className="text-xl text-gray-300 leading-relaxed">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold !mb-6">Get In Touch</h1>
+            <p className="text-base sm:text-lg md:text-xl text-gray-300 leading-relaxed max-w-3xl !mx-auto">
               Ready to transform your organization? Let's start a conversation about your strategic goals and how we can help you achieve them.
             </p>
           </motion.div>
@@ -65,8 +65,8 @@ export function ContactPage() {
 
       {/* Contact Form & Info */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-7xl">
-          <div className="grid lg:grid-cols-5 gap-12">
+        <div className="container !mx-auto !px-4 max-w-7xl">
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
             {/* Contact Form */}
             <motion.div
               initial={{ opacity: 0, x: -30 }}
@@ -74,12 +74,12 @@ export function ContactPage() {
               viewport={{ once: true }}
               className="lg:col-span-3"
             >
-              <div className="bg-white rounded-3xl shadow-xl p-8 lg:p-12">
-                <h2 className="text-3xl font-bold text-[#0f1729] mb-6">Send Us a Message</h2>
+              <div className="bg-white rounded-3xl shadow-xl !p-6 sm:!p-8 lg:!p-12">
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#0f1729] !mb-6">Send Us a Message</h2>
                 <form onSubmit={handleSubmit} className="space-y-6">
-                  <div className="grid md:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">
+                      <label className="block text-sm font-semibold text-gray-700 !mb-2">
                         Full Name *
                       </label>
                       <input
@@ -93,7 +93,7 @@ export function ContactPage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">
+                      <label className="block text-sm font-semibold text-gray-700 !mb-2">
                         Email Address *
                       </label>
                       <input
@@ -108,9 +108,9 @@ export function ContactPage() {
                     </div>
                   </div>
 
-                  <div className="grid md:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">
+                      <label className="block text-sm font-semibold text-gray-700 !mb-2">
                         Phone Number
                       </label>
                       <input
@@ -123,7 +123,7 @@ export function ContactPage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">
+                      <label className="block text-sm font-semibold text-gray-700 !mb-2">
                         Company/Organization
                       </label>
                       <input
@@ -138,7 +138,7 @@ export function ContactPage() {
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 mb-2">
+                    <label className="block text-sm font-semibold text-gray-700 !mb-2">
                       Service Interested In
                     </label>
                     <select
@@ -160,7 +160,7 @@ export function ContactPage() {
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold text-gray-700 mb-2">
+                    <label className="block text-sm font-semibold text-gray-700 !mb-2">
                       Message *
                     </label>
                     <textarea
@@ -190,17 +190,17 @@ export function ContactPage() {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="lg:col-span-2 space-y-8"
+              className="lg:col-span-2 space-y-6 lg:space-y-8"
             >
-              <div className="bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-3xl p-8 text-white">
-                <h3 className="text-2xl font-bold mb-6">Contact Information</h3>
+              <div className="bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-3xl !p-6 sm:!p-8 text-white">
+                <h3 className="text-xl sm:text-2xl font-bold !mb-6">Contact Information</h3>
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
                     <div className="w-12 h-12 bg-[#d4af37] rounded-lg flex items-center justify-center flex-shrink-0">
                       <Phone className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Phone</div>
+                      <div className="font-semibold !mb-1">Phone</div>
                       <a href="tel:+251911234567" className="text-gray-300 hover:text-[#d4af37] transition-colors">
                         +251930296559
                       </a>
@@ -212,9 +212,9 @@ export function ContactPage() {
                       <Mail className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Email</div>
-                      <a href="mailto: gmzprojectbusinessconsulting@gmail.com" className="text-gray-300 hover:text-[#d4af37] transition-colors">
-                         gmzprojectbusinessconsulting@gmail.com
+                      <div className="font-semibold !mb-1">Email</div>
+                      <a href="mailto:gmzprojectbusinessconsulting@gmail.com" className="break-all text-gray-300 hover:text-[#d4af37] transition-colors">
+                        gmzprojectbusinessconsulting@gmail.com
                       </a>
                     </div>
                   </div>
@@ -224,7 +224,7 @@ export function ContactPage() {
                       <MapPin className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Headquarters</div>
+                      <div className="font-semibold !mb-1">Headquarters</div>
                       <div className="text-gray-300">
                         Bole Road<br />
                         Addis Ababa, Ethiopia
@@ -237,7 +237,7 @@ export function ContactPage() {
                       <Clock className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Business Hours</div>
+                      <div className="font-semibold !mb-1">Business Hours</div>
                       <div className="text-gray-300">
                         Monday - Friday: 8:00 AM - 6:00 PM<br />
                         Saturday: 9:00 AM - 1:00 PM<br />
@@ -247,8 +247,8 @@ export function ContactPage() {
                   </div>
                 </div>
 
-                <div className="mt-8 pt-8 border-t border-white/20">
-                  <h4 className="font-semibold mb-4">Follow Us</h4>
+                <div className="!mt-8 !pt-8 border-t border-white/20">
+                  <h4 className="font-semibold !mb-4">Follow Us</h4>
                   <div className="flex gap-3">
                     <a href="#" className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-[#d4af37] transition-all">
                       <Linkedin className="w-5 h-5" />
@@ -263,9 +263,9 @@ export function ContactPage() {
                 </div>
               </div>
 
-              <div className="bg-white rounded-3xl p-8 shadow-xl">
-                <h3 className="text-xl font-bold text-[#0f1729] mb-4">Book a Consultation</h3>
-                <p className="text-gray-600 mb-6">
+              <div className="bg-white rounded-3xl !p-6 sm:!p-8 shadow-xl">
+                <h3 className="text-xl font-bold text-[#0f1729] !mb-4">Book a Consultation</h3>
+                <p className="text-gray-600 !mb-6">
                   Schedule a free 30-minute consultation to discuss your strategic needs.
                 </p>
                 <button className="w-full !px-6 !py-3 bg-[#d4af37] text-white rounded-lg hover:bg-[#b8941f] transition-all">
@@ -279,22 +279,22 @@ export function ContactPage() {
 
       {/* Office Locations */}
       <section className="!py-24 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Our Offices
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
              currently, we have offices in Addis Ababa, Ethiopia, Contact us to find out more about our local teams and how they can support your organization.
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {offices.map((office, index) => (
               <motion.div
                 key={index}
@@ -302,19 +302,19 @@ export function ContactPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="bg-gray-50 rounded-2xl p-8 shadow-md hover:shadow-xl transition-all"
+                className="bg-gray-50 rounded-2xl !p-8 shadow-md hover:shadow-xl transition-all"
               >
                 {office.isHeadquarters && (
-                  <div className="inline-block !px-3 !py-1 bg-[#d4af37] text-white text-xs rounded-full mb-4">
+                  <div className="inline-block !px-3 !py-1 bg-[#d4af37] text-white text-xs rounded-full !mb-4">
                     Headquarters
                   </div>
                 )}
-                <h3 className="text-2xl font-bold text-[#0f1729] mb-2">{office.city}</h3>
-                <div className="text-gray-600 mb-6">{office.country}</div>
+                <h3 className="text-2xl font-bold text-[#0f1729] !mb-2">{office.city}</h3>
+                <div className="text-gray-600 !mb-6">{office.country}</div>
 
                 <div className="space-y-4">
                   <div className="flex items-start gap-3 text-sm">
-                    <MapPin className="w-5 h-5 text-[#d4af37] flex-shrink-0 mt-0.5" />
+                    <MapPin className="w-5 h-5 text-[#d4af37] flex-shrink-0 !mt-0.5" />
                     <span className="text-gray-700">{office.address}</span>
                   </div>
                   <div className="flex items-center gap-3 text-sm">
@@ -325,7 +325,7 @@ export function ContactPage() {
                   </div>
                   <div className="flex items-center gap-3 text-sm">
                     <Mail className="w-5 h-5 text-[#d4af37] flex-shrink-0" />
-                    <a href={`mailto:${office.email}`} className="text-gray-700 hover:text-[#d4af37] transition-colors">
+                    <a href={`mailto:${office.email}`} className="break-all text-gray-700 hover:text-[#d4af37] transition-colors">
                       {office.email}
                     </a>
                   </div>
@@ -338,10 +338,10 @@ export function ContactPage() {
 
       {/* Map Placeholder */}
       <section className="!py-0">
-  <div className="w-full h-[500px] overflow-hidden rounded-xl">
-    <AddisMap />
-  </div>
-</section>
+        <div className="w-full h-[320px] sm:h-[400px] lg:h-[500px] overflow-hidden rounded-xl">
+          <AddisMap />
+        </div>
+      </section>
     </div>
   );
 }

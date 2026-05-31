@@ -35,7 +35,7 @@ export function Header() {
           : 'bg-white'
       }`}
     >
-      <div className="container mx-auto !px-4 max-w-7xl">
+      <div className="container !mx-auto !px-4 max-w-7xl">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-3">
             <div className="w-12 h-12 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-lg flex items-center justify-center">
@@ -73,7 +73,7 @@ export function Header() {
 
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden p-2 text-[#1a1f36]"
+              className="lg:hidden !p-2 text-[#1a1f36]"
             >
               {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -89,7 +89,7 @@ export function Header() {
             exit={{ opacity: 0, height: 0 }}
             className="lg:hidden bg-white border-t overflow-hidden"
           >
-            <nav className="container mx-auto !px-4 !py-6 flex flex-col gap-4">
+            <nav className="container !mx-auto !px-4 !py-6 flex flex-col gap-4">
               {navigation.map((item) => (
                 <Link
                   key={item.path}

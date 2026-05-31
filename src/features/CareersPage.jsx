@@ -137,13 +137,13 @@ export function CareersPage() {
     <div className="min-h-screen">
       {/* Hero */}
       <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Join Our Team</h1>
+            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Join Our Team</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               Build your career with East Africa's leading strategic consulting firm. Make an impact while developing your expertise.
             </p>
@@ -153,25 +153,25 @@ export function CareersPage() {
 
       {/* Culture */}
       <section className="!py-24 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-4xl font-bold text-[#0f1729] mb-6">Our Culture</h2>
-              <p className="text-lg text-gray-700 mb-6 leading-relaxed">
+              <h2 className="text-4xl font-bold text-[#0f1729] !mb-6">Our Culture</h2>
+              <p className="text-lg text-gray-700 !mb-6 leading-relaxed">
                 At GMZ Consulting, we foster a culture of excellence, collaboration, and continuous learning. Our team members work on challenging projects that create real impact for organizations across Africa.
               </p>
-              <p className="text-lg text-gray-700 mb-8 leading-relaxed">
+              <p className="text-lg text-gray-700 !mb-8 leading-relaxed">
                 We believe in investing in our people through professional development, mentorship, and opportunities for growth. Join us to work alongside talented professionals who are passionate about driving organizational transformation.
               </p>
 
               <div className="grid grid-cols-2 gap-6">
                 {values.map((value, index) => (
-                  <div key={index} className="border-l-4 border-[#d4af37] pl-4">
-                    <h3 className="font-bold text-[#0f1729] mb-2">{value.title}</h3>
+                  <div key={index} className="border-l-4 border-[#d4af37] !pl-4">
+                    <h3 className="font-bold text-[#0f1729] !mb-2">{value.title}</h3>
                     <p className="text-sm text-gray-600">{value.description}</p>
                   </div>
                 ))}
@@ -195,17 +195,17 @@ export function CareersPage() {
 
       {/* Benefits */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Why Join GMZ
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
               We offer more than just a job – we offer a career with purpose and growth
             </p>
           </motion.div>
@@ -218,12 +218,12 @@ export function CareersPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition-all"
+                className="bg-white !p-8 rounded-2xl shadow-md hover:shadow-xl transition-all"
               >
-                <div className="w-16 h-16 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-xl flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-xl flex items-center justify-center !mb-6">
                   <benefit.icon className="w-8 h-8 text-[#d4af37]" />
                 </div>
-                <h3 className="text-xl font-bold text-[#0f1729] mb-3">{benefit.title}</h3>
+                <h3 className="text-xl font-bold text-[#0f1729] !mb-3">{benefit.title}</h3>
                 <p className="text-gray-600">{benefit.description}</p>
               </motion.div>
             ))}
@@ -233,17 +233,17 @@ export function CareersPage() {
 
       {/* Open Positions */}
       <section className="!py-24 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center !mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Open Positions
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
               Explore opportunities to join our team
             </p>
           </motion.div>
@@ -258,10 +258,10 @@ export function CareersPage() {
                 transition={{ delay: index * 0.1 }}
                 className="bg-gray-50 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all"
               >
-                <div className="p-8">
-                  <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 mb-6">
+                <div className="!p-8">
+                  <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 !mb-6">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#0f1729] mb-3">{position.title}</h3>
+                      <h3 className="text-2xl font-bold text-[#0f1729] !mb-3">{position.title}</h3>
                       <div className="flex flex-wrap gap-4 text-sm text-gray-600">
                         <div className="flex items-center gap-2">
                           <Briefcase className="w-4 h-4 text-[#d4af37]" />
@@ -286,14 +286,14 @@ export function CareersPage() {
                     </button>
                   </div>
 
-                  <p className="text-gray-700 mb-6">{position.description}</p>
+                  <p className="text-gray-700 !mb-6">{position.description}</p>
 
                   <div>
-                    <h4 className="font-semibold text-[#0f1729] mb-3">Requirements</h4>
+                    <h4 className="font-semibold text-[#0f1729] !mb-3">Requirements</h4>
                     <ul className="space-y-2">
                       {position.requirements.map((req, i) => (
                         <li key={i} className="flex items-start gap-2 text-gray-700">
-                          <div className="w-1.5 h-1.5 bg-[#d4af37] rounded-full mt-2 flex-shrink-0"></div>
+                          <div className="w-1.5 h-1.5 bg-[#d4af37] rounded-full !mt-2 flex-shrink-0"></div>
                           <span>{req}</span>
                         </li>
                       ))}
@@ -308,17 +308,17 @@ export function CareersPage() {
 
       {/* Application CTA */}
       <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-white !mb-6">
               Don't See the Right Position?
             </h2>
-            <p className="text-xl text-gray-300 mb-10 leading-relaxed">
+            <p className="text-xl text-gray-300 !mb-10 leading-relaxed">
               We're always looking for talented professionals. Send us your CV and we'll keep you in mind for future opportunities.
             </p>
             <button className="inline-flex items-center gap-2 !px-8 !py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">

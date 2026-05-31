@@ -115,13 +115,13 @@ export function BlogPage() {
     <div className="min-h-screen">
       {/* Hero */}
       <section className="relative !py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] text-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center max-w-4xl mx-auto"
+            className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Insights & Articles</h1>
+            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Insights & Articles</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               Expert perspectives on business strategy, organizational development, and industry trends
             </p>
@@ -131,7 +131,7 @@ export function BlogPage() {
 
       {/* Featured Post */}
       <section className="!py-16 bg-white">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -151,17 +151,17 @@ export function BlogPage() {
               </div>
             </div>
 
-            <div className="p-8 lg:p-12">
-              <div className="inline-block !px-3 !py-1 bg-[#0f1729] text-[#d4af37] rounded-full text-sm mb-4">
+            <div className="!p-8 lg:!p-12">
+              <div className="inline-block !px-3 !py-1 bg-[#0f1729] text-[#d4af37] rounded-full text-sm !mb-4">
                 {featuredPost.category}
               </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#0f1729] mb-4">
+              <h2 className="text-3xl md:text-4xl font-bold text-[#0f1729] !mb-4">
                 {featuredPost.title}
               </h2>
-              <p className="text-lg text-gray-700 mb-6 leading-relaxed">
+              <p className="text-lg text-gray-700 !mb-6 leading-relaxed">
                 {featuredPost.excerpt}
               </p>
-              <div className="flex items-center gap-6 text-sm text-gray-600 mb-6">
+              <div className="flex items-center gap-6 text-sm text-gray-600 !mb-6">
                 <div className="flex items-center gap-2">
                   <User className="w-4 h-4 text-[#d4af37]" />
                   <span>{featuredPost.author}</span>
@@ -183,7 +183,7 @@ export function BlogPage() {
 
       {/* Search and Filter */}
       <section className="!py-8 bg-gray-50 border-y sticky top-20 z-40">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
             <div className="relative w-full md:w-96">
               <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" />
@@ -192,7 +192,7 @@ export function BlogPage() {
                 placeholder="Search articles..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-12 pr-4 !py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37]"
+                className="w-full !pl-12 !pr-4 !py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37]"
               />
             </div>
 
@@ -217,7 +217,7 @@ export function BlogPage() {
 
       {/* Blog Grid */}
       <section className="!py-24 bg-gray-50">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredPosts.map((post, index) => (
               <motion.article
@@ -241,11 +241,11 @@ export function BlogPage() {
                       </span>
                     </div>
                   </div>
-                  <div className="p-6 flex flex-col flex-grow">
-                    <h3 className="text-xl font-bold text-[#0f1729] mb-3 group-hover:text-[#d4af37] transition-colors">
+                  <div className="!p-6 flex flex-col flex-grow">
+                    <h3 className="text-xl font-bold text-[#0f1729] !mb-3 group-hover:text-[#d4af37] transition-colors">
                       {post.title}
                     </h3>
-                    <p className="text-gray-600 mb-4 flex-grow">{post.excerpt}</p>
+                    <p className="text-gray-600 !mb-4 flex-grow">{post.excerpt}</p>
                     <div className="space-y-3">
                       <div className="flex items-center gap-4 text-xs text-gray-500">
                         <div className="flex items-center gap-1">
@@ -281,20 +281,20 @@ export function BlogPage() {
 
       {/* Newsletter */}
       <section className="!py-24 bg-gradient-to-br from-[#0f1729] to-[#1a1f36]">
-        <div className="container mx-auto !px-4 max-w-7xl">
+        <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center max-w-3xl mx-auto"
+            className="text-center max-w-3xl !mx-auto"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-white !mb-6">
               Stay Informed
             </h2>
-            <p className="text-xl text-gray-300 mb-10 leading-relaxed">
+            <p className="text-xl text-gray-300 !mb-10 leading-relaxed">
               Subscribe to our newsletter for the latest insights, industry trends, and expert perspectives
             </p>
-            <form className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+            <form className="flex flex-col sm:flex-row gap-4 max-w-xl !mx-auto">
               <input
                 type="email"
                 placeholder="Enter your email"
@@ -307,7 +307,7 @@ export function BlogPage() {
                 Subscribe
               </button>
             </form>
-            <p className="text-sm text-gray-400 mt-4">
+            <p className="text-sm text-gray-400 !mt-4">
               No spam. Unsubscribe anytime.
             </p>
           </motion.div>
