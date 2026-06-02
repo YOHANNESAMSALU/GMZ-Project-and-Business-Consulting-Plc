@@ -7,14 +7,14 @@ import { ScrollToTop } from '../components/ScrollToTop.jsx';
 import "leaflet/dist/leaflet.css";
 
 export const metadata = {
-  title: 'GMZ Corporate Consulting Website',
-  description: 'GMZ corporate consulting website offers strategic business solutions for NGOs, government organizations, and private enterprises, featuring modern design and seamless user experience.',
+  title: 'GMZ Consulting | Addis Ababa, Ethiopia',
+  description: 'GMZ Consulting delivers Ethiopian-local strategic consulting, business planning, and project evaluation for NGOs, government institutions, and private enterprises.',
   robots: 'noindex, nofollow',
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="h-full">
+    <html lang="en-ET" className="h-full">
       <body className="h-full m-0">
         <ScrollToTop />
         <div className="min-h-screen flex flex-col">

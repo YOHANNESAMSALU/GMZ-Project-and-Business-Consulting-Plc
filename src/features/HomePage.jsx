@@ -4,18 +4,20 @@ import { ArrowRight, Target, TrendingUp, Users, Award, BarChart3, Shield, Chevro
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { AnimatedCounter } from '../components/AnimatedCounter';
+import { localMedia } from '../lib/localMedia';
 export function HomePage() {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
+
   const services = [
     {
       icon: Target,
       title: 'Strategic Planning',
-      description: 'Comprehensive strategic frameworks that align with your organizational vision and drive sustainable growth.',
+      description: 'Comprehensive strategic frameworks that align with your organizational vision and drive sustainable growth in Ethiopia.',
     },
     {
       icon: TrendingUp,
       title: 'Business Growth Strategy',
-      description: 'Data-driven growth strategies that identify opportunities and accelerate market expansion.',
+      description: 'Data-driven growth strategies that identify opportunities and accelerate market expansion in local markets.',
     },
     {
       icon: Users,
@@ -25,17 +27,17 @@ export function HomePage() {
     {
       icon: BarChart3,
       title: 'Feasibility Study',
-      description: 'Rigorous analysis and market research to validate your business concepts and investments.',
+      description: 'Rigorous analysis and market research to validate your business concepts and investments in the Ethiopian market.',
     },
     {
       icon: Shield,
       title: 'Business Plan Development',
-      description: 'Investor-ready business plans with financial modeling and comprehensive market analysis.',
+      description: 'Investor-ready business plans with financial modeling and comprehensive market analysis for local investors.',
     },
     {
       icon: Award,
       title: 'NGO Project Evaluation',
-      description: 'Impact assessment and project evaluation for non-profit organizations and development programs.',
+      description: 'Impact assessment and project evaluation for non-profit organizations and development programs across Ethiopia.',
     },
   ];
 
@@ -47,33 +49,33 @@ export function HomePage() {
   ];
 
   const partners = [
-    'World Bank', 'USAID', 'UN Development', 'African Development Bank',
-    'Ministry of Finance', 'Ethiopian Investment Commission'
+    'Commercial Bank of Ethiopia', 'Ethiopian Airlines', 'Ethio telecom', 'Addis Ababa University',
+    'Ethiopian Investment Commission', 'Ministry of Innovation and Technology'
   ];
 
   const caseStudies = [
     {
-      title: 'Digital Transformation for National Bank',
+      title: 'Digital Transformation for Commercial Bank of Ethiopia',
       industry: 'Banking & Finance',
       result: '40% efficiency increase',
-      image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&auto=format',
+      image: localMedia.caseBanking,
     },
     {
-      title: 'Market Expansion Strategy',
+      title: 'Market Expansion Strategy for a Local Manufacturer',
       industry: 'Manufacturing',
-      result: '$5M revenue growth',
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format',
+      result: '15% revenue growth',
+      image: "	https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format",
     },
     {
-      title: 'NGO Impact Assessment',
+      title: 'NGO Impact Assessment in Oromia',
       industry: 'Non-Profit',
       result: '85% program effectiveness',
-      image: 'https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=800&auto=format',
+      image: "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=800&auto=format",
     },
   ];
 
   const processSteps = [
-    { number: 1, title: 'Discovery', description: 'Understanding your challenges and objectives' },
+    { number: 1, title: 'Discovery', description: 'Understanding your local challenges and objectives' },
     { number: 2, title: 'Research', description: 'In-depth analysis and market insights' },
     { number: 3, title: 'Strategy', description: 'Developing tailored solutions' },
     { number: 4, title: 'Implementation', description: 'Executing with precision and agility' },
@@ -82,46 +84,46 @@ export function HomePage() {
 
   const testimonials = [
     {
-      quote: 'GMZ Consulting transformed our organization with their strategic insights. Their expertise in the NGO sector is unmatched.',
-      author: 'Dr. Sarah Johnson',
-      position: 'Executive Director, Hope Foundation',
+      quote: 'GMZ Consulting transformed our organization with practical strategy and a deep understanding of the Ethiopian market.',
+      author: 'Dr. Tsedey Gebremariam',
+      position: 'Executive Director, Hope Foundation Ethiopia',
       rating: 5,
     },
     {
       quote: 'The feasibility study conducted by GMZ was thorough and instrumental in securing our investment. Highly professional team.',
-      author: 'Michael Chen',
-      position: 'CEO, TechVentures Ltd',
+      author: 'Mekonnen Wondimu',
+      position: 'CEO, Bole Tech Ventures',
       rating: 5,
     },
     {
-      quote: 'Their business plan development service exceeded expectations. We successfully raised $2M in funding.',
-      author: 'Amara Okonkwo',
-      position: 'Founder, Green Energy Solutions',
+      quote: 'Their business plan development service exceeded expectations. We successfully raised capital for our expansion in Addis Ababa.',
+      author: 'Almaz Fikru',
+      position: 'Founder, Green Energy Solutions Ethiopia',
       rating: 5,
     },
   ];
 
   const blogPosts = [
     {
-      title: 'Strategic Planning in Emerging Markets',
+      title: 'Strategic Planning for Ethiopian Enterprises',
       category: 'Strategy',
       date: 'May 15, 2026',
-      image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format',
-      excerpt: 'Key considerations for developing effective strategies in dynamic business environments.',
+      image: localMedia.blogStrategy,
+      excerpt: "Key considerations for developing effective strategies in Ethiopia's dynamic business environment.",
     },
     {
-      title: 'NGO Sector Trends 2026',
+      title: 'NGO Sector Trends in Ethiopia',
       category: 'Non-Profit',
       date: 'May 10, 2026',
-      image: 'https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&auto=format',
-      excerpt: 'Analysis of emerging trends shaping the future of non-profit organizations.',
+      image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&auto=format",
+      excerpt: 'Analysis of emerging trends shaping the future of Ethiopian non-profit organizations.',
     },
     {
       title: 'Digital Transformation Best Practices',
       category: 'Technology',
       date: 'May 5, 2026',
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&auto=format',
-      excerpt: 'A comprehensive guide to successful digital transformation initiatives.',
+      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&auto=format",
+      excerpt: 'A practical guide to successful digital transformation initiatives for local teams.',
     },
   ];
 
@@ -148,13 +150,13 @@ export function HomePage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white !mb-6 leading-tight">
+              <h1 className="text-4xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white !mb-6 leading-tight">
                 Transform Your
                 <span className="text-[#d4af37] block">Business Vision</span>
                 Into Reality
               </h1>
               <p className="text-base sm:text-lg md:text-xl text-gray-300 !mb-8 leading-relaxed max-w-2xl">
-                Strategic consulting excellence for NGOs, government organizations, and private enterprises.
+                Strategic consulting excellence for Ethiopian NGOs, government organizations, and private enterprises.
                 We deliver sustainable growth through data-driven insights and innovative solutions.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -198,8 +200,8 @@ export function HomePage() {
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-[#d4af37]/20 to-transparent rounded-3xl blur-2xl"></div>
                 <img
-                  src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&auto=format"
-                  alt="Professional Team"
+                  src={localMedia.homeHero}
+                  alt="Ethiopian consulting team"
                   className="relative rounded-3xl shadow-2xl"
                 />
               </div>
@@ -216,7 +218,7 @@ export function HomePage() {
       <section className="!py-16 bg-white border-b">
         <div className="container !mx-auto !px-4 max-w-7xl">
           <h3 className="text-center text-sm uppercase tracking-wider text-gray-500 !mb-8">
-            Trusted by Leading Organizations
+            Trusted by Leading Ethiopian Organizations
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
             {partners.map((partner, index) => (
@@ -243,7 +245,7 @@ export function HomePage() {
               Our Services
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl !mx-auto !pb-4">
-              Comprehensive consulting solutions designed to drive organizational excellence and sustainable growth
+              Comprehensive consulting solutions designed to drive organizational excellence and sustainable growth in Ethiopia
             </p>
           </motion.div>
 
@@ -278,7 +280,7 @@ export function HomePage() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="!py-24 bg-white">
+      <section className="!py-12 bg-white">
         <div className="container !mx-auto !px-4 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <motion.div
@@ -289,14 +291,14 @@ export function HomePage() {
               <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-6">
                 Why Choose GMZ Consulting
               </h2>
-              <p className="text-xl text-gray-600 !mb-8">
+              <p className="text-base sm:text-lg md:text-xl text-gray-600 !mb-8">
                 We combine deep industry expertise with innovative methodologies to deliver exceptional results for our clients.
               </p>
               <div className="space-y-6">
                 {[
                   { title: '15+ Years Experience', desc: 'Proven track record across diverse industries and sectors' },
                   { title: 'Data-Driven Approach', desc: 'Evidence-based strategies backed by rigorous analysis' },
-                  { title: 'Expert Consultants', desc: 'Team of seasoned professionals with global expertise' },
+                  { title: 'Expert Consultants', desc: 'Team of seasoned professionals with local expertise' },
                   { title: 'Sustainable Growth Focus', desc: 'Long-term value creation and organizational resilience' },
                   { title: 'NGO & Government Expertise', desc: 'Specialized knowledge in public and non-profit sectors' },
                 ].map((item, index) => (
@@ -317,8 +319,8 @@ export function HomePage() {
               viewport={{ once: true }}
             >
               <img
-                src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&auto=format"
-                alt="Team collaboration"
+                src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&auto=format&fit=crop&q=80"
+                alt="Ethiopian team collaboration"
                 className="rounded-3xl shadow-2xl"
               />
             </motion.div>
@@ -327,18 +329,18 @@ export function HomePage() {
       </section>
 
       {/* Case Studies */}
-      <section className="!py-24 bg-gray-50">
+      <section className="!py-10 bg-gray-50">
         <div className="container !mx-auto !px-4 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center !mb-16"
+            className="text-center !mb-8"
           >
             <h2 className="text-4xl md:text-5xl font-bold text-[#0f1729] !mb-4">
               Success Stories
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
+            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl !mx-auto">
               Real results for real organizations. Explore our portfolio of transformative projects.
             </p>
           </motion.div>
@@ -372,7 +374,7 @@ export function HomePage() {
             ))}
           </div>
 
-          <div className="text-center !mt-12">
+          <div className="text-center !mt-8">
             <Link
               href="/case-studies"
               className="inline-flex items-center gap-2 !px-8 !py-4 bg-[#d4af37] text-white rounded-xl hover:bg-[#b8941f] transition-all shadow-lg hover:shadow-xl"
@@ -495,7 +497,7 @@ export function HomePage() {
               Latest Insights
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
-              Expert perspectives on business strategy, organizational development, and industry trends
+              Expert perspectives on Ethiopian business strategy, organizational development, and market trends
             </p>
           </motion.div>
 

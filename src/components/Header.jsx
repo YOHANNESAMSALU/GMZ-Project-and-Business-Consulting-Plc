@@ -38,12 +38,19 @@ export function Header() {
       <div className="container !mx-auto !px-4 max-w-7xl">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-gradient-to-br from-[#0f1729] to-[#1a1f36] rounded-lg flex items-center justify-center">
-              <span className="text-[#d4af37] font-bold text-xl">GMZ</span>
+            <div className="w-14 h-14 bg-white rounded-lg overflow-hidden flex items-center justify-center">
+          <img
+            src="/gmz-logo.png"
+            alt="GMZ Logo"
+            className="w-full h-full object-cover scale-125"
+          />
             </div>
             <div className="hidden md:block">
-              <div className="font-bold text-[#0f1729] text-lg leading-tight">GMZ Consulting</div>
-              <div className="text-xs text-gray-600">Project & Business Excellence</div>
+              <div className="font-bold text-[#0f1729] text-lg leading-tight"><abbr title="Great Mission Zealous Execution">GMZ</abbr> Consulting</div>
+            <div className="md:text-xs text-gray-600">
+              Helping consultancy firms build high-impact digital presence
+              </div>
+
             </div>
           </Link>
 

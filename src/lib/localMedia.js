@@ -1,0 +1,20 @@
+export const localMedia = {
+  homeHero: '/ethiopian/hero_consulting.png',
+  teamExecutive: '/ethiopian/founder.png',
+  teamStrategy: '/ethiopian/chief-strategy-officer.png',
+  teamOperations: '/ethiopian/director-of-operations.png',
+  cultureScene: '/ethiopian/landscape-culture.svg',
+  blogFeatured: '/ethiopian/hero-consulting.svg',
+  blogStrategy: '/ethiopian/latest-insight.png',
+  // blogStrategy: '/ethiopian/building-comunity.png',
+  blogNgo: '/ethiopian/portrait-strategy.svg',
+  blogTech: '/ethiopian/building-comunity.png',
+  caseBanking: '/ethiopian/success_story1.png',
+  caseGrowth: '/ethiopian/landscape-culture.svg',
+  caseNgo: '/ethiopian/portrait-strategy.svg',
+  caseGovernment: '/ethiopian/portrait-executive.svg',
+  caseTech: '/ethiopian/portrait-executive.svg',
+  caseAgriculture: '/ethiopian/portrait-strategy.svg',
+  headOfNgo: '/ethiopian/head-of-NGO-services.png',
+
+};

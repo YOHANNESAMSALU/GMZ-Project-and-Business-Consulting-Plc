@@ -3,6 +3,7 @@
 import { motion } from 'motion/react';
 import { Calendar, User, ArrowRight, Search, Tag } from 'lucide-react';
 import { useState } from 'react';
+import { localMedia } from '../lib/localMedia';
 
 export function BlogPage() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -11,12 +12,12 @@ export function BlogPage() {
   const categories = ['All', 'Strategy', 'Non-Profit', 'Technology', 'Leadership', 'Market Insights'];
 
   const featuredPost = {
-    title: 'The Future of Strategic Planning in Africa',
-    excerpt: 'Exploring how African organizations can leverage strategic planning frameworks to navigate emerging market challenges and capitalize on growth opportunities in 2026 and beyond.',
+    title: 'The Future of Strategic Planning in Ethiopia',
+    excerpt: 'Exploring how Ethiopian organizations can leverage strategic planning frameworks to navigate emerging market challenges and capitalize on growth opportunities in 2026 and beyond.',
     category: 'Strategy',
     date: 'May 20, 2026',
-    author: 'Dr. Getachew Mekonen',
-    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&auto=format',
+    author: 'Dr. Getachew Mekonnen',
+    image: localMedia.blogStrategy,
     readTime: '8 min read'
   };
 
@@ -27,7 +28,7 @@ export function BlogPage() {
       category: 'Strategy',
       date: 'May 15, 2026',
       author: 'Zewditu Alemayehu',
-      image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format',
+      image: localMedia.blogStrategy,
       readTime: '6 min read'
     },
     {
@@ -35,8 +36,8 @@ export function BlogPage() {
       excerpt: 'Analysis of emerging trends shaping the future of non-profit organizations.',
       category: 'Non-Profit',
       date: 'May 10, 2026',
-      author: 'Sara Johnson',
-      image: 'https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&auto=format',
+      author: 'Yordanos Bekele',
+      image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&auto=format",
       readTime: '7 min read'
     },
     {
@@ -45,7 +46,7 @@ export function BlogPage() {
       category: 'Technology',
       date: 'May 5, 2026',
       author: 'Michael Tadesse',
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&auto=format',
+      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&auto=format",
       readTime: '10 min read'
     },
     {
@@ -53,17 +54,17 @@ export function BlogPage() {
       excerpt: 'How effective leadership drives organizational transformation.',
       category: 'Leadership',
       date: 'April 28, 2026',
-      author: 'Dr. Getachew Mekonen',
-      image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&auto=format',
+      author: 'Dr. Getachew Mekonnen',
+      image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&auto=format",
       readTime: '5 min read'
     },
     {
-      title: 'Market Entry Strategies for African Markets',
-      excerpt: 'Proven approaches for successfully entering and scaling in African markets.',
+      title: 'Market Entry Strategies for Ethiopian Markets',
+      excerpt: 'Proven approaches for successfully entering and scaling in Ethiopian markets.',
       category: 'Market Insights',
       date: 'April 22, 2026',
       author: 'Zewditu Alemayehu',
-      image: 'https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&auto=format',
+      image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&auto=format",
       readTime: '8 min read'
     },
     {
@@ -71,8 +72,8 @@ export function BlogPage() {
       excerpt: 'Best practices for NGOs to demonstrate program effectiveness.',
       category: 'Non-Profit',
       date: 'April 15, 2026',
-      author: 'Sara Johnson',
-      image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&auto=format',
+      author: 'Yordanos Bekele',
+      image: localMedia.blogNgo,
       readTime: '6 min read'
     },
     {
@@ -81,7 +82,7 @@ export function BlogPage() {
       category: 'Strategy',
       date: 'April 8, 2026',
       author: 'Michael Tadesse',
-      image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&auto=format',
+      image: localMedia.blogTech,
       readTime: '7 min read'
     },
     {
@@ -89,8 +90,8 @@ export function BlogPage() {
       excerpt: 'How data-driven approaches enhance strategic decision making.',
       category: 'Strategy',
       date: 'April 1, 2026',
-      author: 'Dr. Getachew Mekonen',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format',
+      author: 'Dr. Getachew Mekonnen',
+      image: localMedia.blogFeatured,
       readTime: '9 min read'
     },
     {
@@ -99,7 +100,7 @@ export function BlogPage() {
       category: 'Strategy',
       date: 'March 25, 2026',
       author: 'Zewditu Alemayehu',
-      image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&auto=format',
+      image: localMedia.blogStrategy,
       readTime: '6 min read'
     },
   ];
@@ -123,7 +124,7 @@ export function BlogPage() {
           >
             <h1 className="text-5xl md:text-6xl font-bold !mb-6">Insights & Articles</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Expert perspectives on business strategy, organizational development, and industry trends
+              Expert perspectives on Ethiopian business strategy, organizational development, and market trends
             </p>
           </motion.div>
         </div>

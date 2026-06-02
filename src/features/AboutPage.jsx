@@ -2,6 +2,7 @@
 import { motion } from 'motion/react';
 import { Target, Users, Award, TrendingUp, Globe, Heart, Briefcase, GraduationCap } from 'lucide-react';
 import {AnimatedCounter} from '../components/AnimatedCounter';
+import { localMedia } from '../lib/localMedia';
 
 export function AboutPage() {
   const values = [
@@ -29,36 +30,36 @@ export function AboutPage() {
 
   const team = [
     {
-      name: 'Dr. Getachew Mekonen',
+      name: ' Moges Alemu Mengist',
       position: 'Founder & CEO',
-      image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format',
+      image: localMedia.teamExecutive,
       bio: 'PhD in Business Strategy with 20+ years of consulting experience',
     },
     {
       name: 'Zewditu Alemayehu',
       position: 'Chief Strategy Officer',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format',
-      bio: 'Former World Bank consultant specializing in organizational development',
+      image: localMedia.teamStrategy,
+      bio: 'Former development advisor specializing in organizational strategy and planning',
     },
     {
       name: 'Michael Tadesse',
       position: 'Director of Operations',
-      image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format',
+      image: localMedia.teamOperations,
       bio: 'MBA with expertise in project management and business transformation',
     },
     {
-      name: 'Sara Johnson',
+      name: 'Yordanos Bekele',
       position: 'Head of NGO Services',
-      image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format',
-      bio: '15+ years leading international development programs',
+      image: localMedia.headOfNgo,
+      bio: '15+ years leading development programs and NGO evaluations in Ethiopia',
     },
   ];
 
   const timeline = [
     { year: '2010', event: 'GMZ Consulting founded in Addis Ababa' },
-    { year: '2013', event: 'Expanded to government consulting services' },
+    { year: '2013', event: 'Expanded to public-sector advisory services' },
     { year: '2016', event: 'Reached 200+ successful projects milestone' },
-    { year: '2019', event: 'Opened regional offices across East Africa' },
+    { year: '2019', event: 'Built partnerships with regional Ethiopian institutions' },
     { year: '2022', event: 'Launched specialized NGO evaluation division' },
     { year: '2026', event: '500+ projects completed, serving 300+ organizations' },
   ];
@@ -82,7 +83,7 @@ export function AboutPage() {
           >
             <h1 className="text-5xl md:text-6xl font-bold !mb-6">About GMZ Consulting</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              For over 15 years, we've been partnering with organizations to unlock their full potential through strategic excellence and innovative solutions.
+              For over 15 years, we've been partnering with Ethiopian organizations to unlock their full potential through strategic excellence and practical solutions.
             </p>
           </motion.div>
         </div>
@@ -99,13 +100,13 @@ export function AboutPage() {
             >
               <h2 className="text-4xl font-bold text-[#0f1729] !mb-6">Our Story</h2>
               <p className="text-lg text-gray-700 !mb-6 leading-relaxed">
-                GMZ Project and Business Consulting was founded in 2010 with a vision to transform how organizations approach strategic challenges. What started as a small team of passionate consultants has grown into one of East Africa's most trusted consulting firms.
+               <abbr title="Great Mission Zealous Execution">GMZ</abbr> (Great Mission Zealous Execution) was founded in 2010 with a vision to transform how Ethiopian organizations approach strategic challenges. What started as a small team of passionate consultants has grown into one of the country's trusted consulting firms.
               </p>
               <p className="text-lg text-gray-700 !mb-6 leading-relaxed">
-                We specialize in serving NGOs, government institutions, and private enterprises, delivering data-driven strategies that create lasting impact. Our multidisciplinary team combines deep industry knowledge with innovative methodologies to help clients navigate complex business environments.
+                We specialize in serving NGOs, government institutions, and private enterprises, delivering data-driven strategies that create lasting impact. Our multidisciplinary team combines deep industry knowledge with innovative methodologies to help clients navigate Ethiopia's business environment.
               </p>
               <p className="text-lg text-gray-700 leading-relaxed">
-                Today, we're proud to have supported over 300 organizations across 15 countries, contributing to sustainable development and economic growth throughout the region.
+                Today, we're proud to have supported over 300 organizations across Ethiopia and the wider region, contributing to sustainable development and economic growth.
               </p>
             </motion.div>
 
@@ -144,7 +145,7 @@ export function AboutPage() {
               <Target className="w-16 h-16 text-[#d4af37] !mb-6" />
               <h2 className="text-3xl font-bold text-[#0f1729] !mb-4">Our Mission</h2>
               <p className="text-lg text-gray-700 leading-relaxed">
-                To empower organizations with strategic insights and innovative solutions that drive sustainable growth, operational excellence, and positive social impact across Africa and beyond.
+                To empower Ethiopian organizations with strategic insights and innovative solutions that drive sustainable growth, operational excellence, and positive social impact.
               </p>
             </motion.div>
 
@@ -158,7 +159,7 @@ export function AboutPage() {
               <Globe className="w-16 h-16 text-[#d4af37] !mb-6" />
               <h2 className="text-3xl font-bold text-[#0f1729] !mb-4">Our Vision</h2>
               <p className="text-lg text-gray-700 leading-relaxed">
-                To be the leading strategic consulting partner in Africa, recognized for transforming organizations and creating lasting value through excellence, innovation, and unwavering commitment to our clients' success.
+                To be the leading strategic consulting partner in Ethiopia, recognized for transforming organizations and creating lasting value through excellence, innovation, and unwavering commitment to our clients' success.
               </p>
             </motion.div>
           </div>
@@ -214,7 +215,7 @@ export function AboutPage() {
               Leadership Team
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
-              Meet the experts driving our mission forward
+              Meet the Ethiopian experts driving our mission forward
             </p>
           </motion.div>
 

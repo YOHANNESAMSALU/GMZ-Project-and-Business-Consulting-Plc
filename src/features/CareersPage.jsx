@@ -1,6 +1,7 @@
 "use client"
 import { motion } from 'motion/react';
 import { Briefcase, MapPin, Clock, ArrowRight, Heart, Users, TrendingUp, Award, GraduationCap, Globe } from 'lucide-react';
+import { localMedia } from '../lib/localMedia';
 
 export function CareersPage() {
   const benefits = [
@@ -32,7 +33,7 @@ export function CareersPage() {
     {
       icon: Globe,
       title: 'Global Exposure',
-      description: 'Opportunities to work on international projects across Africa',
+      description: 'Opportunities to work on impactful projects across Ethiopia and the region',
     },
   ];
 
@@ -49,7 +50,7 @@ export function CareersPage() {
         '5+ years consulting experience',
         'Proven track record in strategy development',
         'Strong analytical and communication skills',
-        'Experience with African markets preferred'
+        'Experience with Ethiopian markets preferred'
       ]
     },
     {
@@ -70,7 +71,7 @@ export function CareersPage() {
     {
       title: 'NGO Sector Specialist',
       department: 'Development Services',
-      location: 'Nairobi, Kenya',
+      location: 'Addis Ababa, Ethiopia',
       type: 'Full-time',
       experience: '4-6 years',
       description: 'Provide specialized consulting services to non-profit organizations including program evaluation and capacity building.',
@@ -145,7 +146,7 @@ export function CareersPage() {
           >
             <h1 className="text-5xl md:text-6xl font-bold !mb-6">Join Our Team</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Build your career with East Africa's leading strategic consulting firm. Make an impact while developing your expertise.
+              Build your career with one of Ethiopia's leading strategic consulting firms. Make an impact while developing your expertise.
             </p>
           </motion.div>
         </div>
@@ -162,7 +163,7 @@ export function CareersPage() {
             >
               <h2 className="text-4xl font-bold text-[#0f1729] !mb-6">Our Culture</h2>
               <p className="text-lg text-gray-700 !mb-6 leading-relaxed">
-                At GMZ Consulting, we foster a culture of excellence, collaboration, and continuous learning. Our team members work on challenging projects that create real impact for organizations across Africa.
+                At GMZ Consulting, we foster a culture of excellence, collaboration, and continuous learning. Our team members work on challenging projects that create real impact for organizations across Ethiopia.
               </p>
               <p className="text-lg text-gray-700 !mb-8 leading-relaxed">
                 We believe in investing in our people through professional development, mentorship, and opportunities for growth. Join us to work alongside talented professionals who are passionate about driving organizational transformation.
@@ -184,8 +185,8 @@ export function CareersPage() {
               viewport={{ once: true }}
             >
               <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&auto=format"
-                alt="Team collaboration"
+                src={localMedia.cultureScene}
+                alt="Ethiopian team collaboration"
                 className="rounded-3xl shadow-2xl"
               />
             </motion.div>
@@ -244,7 +245,7 @@ export function CareersPage() {
               Open Positions
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
-              Explore opportunities to join our team
+              Explore opportunities to join our team in Addis Ababa
             </p>
           </motion.div>
 

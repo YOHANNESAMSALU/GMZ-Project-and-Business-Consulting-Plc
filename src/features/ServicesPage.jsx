@@ -169,7 +169,7 @@ export function ServicesPage() {
     },
     {
       question: 'Do you work with both private companies and NGOs?',
-      answer: 'Yes, we serve a diverse range of clients including private businesses, NGOs, government institutions, and international development organizations. Our team has specialized expertise across all sectors.'
+      answer: 'Yes, we serve a diverse range of clients including private businesses, NGOs, government institutions, and development organizations. Our team has specialized expertise across Ethiopia.'
     },
     {
       question: 'What is your approach to client confidentiality?',
@@ -197,7 +197,7 @@ export function ServicesPage() {
           >
             <h1 className="text-5xl md:text-6xl font-bold !mb-6">Our Services</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Comprehensive consulting solutions designed to drive organizational excellence and sustainable growth across all sectors
+              Comprehensive consulting solutions designed to drive organizational excellence and sustainable growth across Ethiopia
             </p>
           </motion.div>
         </div>

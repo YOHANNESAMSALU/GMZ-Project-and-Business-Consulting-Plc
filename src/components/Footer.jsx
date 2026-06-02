@@ -11,16 +11,20 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
             <div className="flex items-center gap-3 !mb-6">
-              <div className="w-12 h-12 bg-gradient-to-br from-[#d4af37] to-[#f0d675] rounded-lg flex items-center justify-center">
-                <span className="text-[#0f1729] font-bold text-xl">GMZ</span>
-              </div>
+             <div className="w-14 h-14 bg-white rounded-lg overflow-hidden flex items-center justify-center">
+          <img
+            src="/gmz-logo.png"
+            alt="GMZ Logo"
+            className="w-full h-full object-cover scale-125"
+          />
+            </div>
               <div>
                 <div className="font-bold text-white text-lg">GMZ Consulting</div>
                 <div className="text-xs text-gray-400">Plc</div>
               </div>
             </div>
             <p className="text-gray-400 text-sm !mb-6">
-              Transforming organizations through strategic excellence. Your trusted partner in business growth and project success.
+              Transforming Ethiopian organizations through strategic excellence. Your trusted partner in business growth, project success, and local impact.
             </p>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-[#d4af37] transition-all">
@@ -87,7 +91,7 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-sm text-gray-400">
                 <MapPin className="w-5 h-5 text-[#d4af37] flex-shrink-0 !mt-0.5" />
-                <span> Addis Ababa, Ethiopia</span>
+                <span>Addis Ababa, Ethiopia</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-400">
                 <Phone className="w-5 h-5 text-[#d4af37] flex-shrink-0" />
@@ -97,8 +101,8 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-400">
                 <Mail className="w-5 h-5 text-[#d4af37] flex-shrink-0" />
-                <a href="mailto: gmzprojectbusinessconsulting@gmail.com" className="hover:text-[#d4af37] transition-colors">
-                   gmzprojectbusinessconsulting@gmail.com
+                <a href="mailto:gmzprojectbusinessconsulting@gmail.com" className="hover:text-[#d4af37] transition-colors">
+                  gmzprojectbusinessconsulting@gmail.com
                 </a>
               </li>
             </ul>

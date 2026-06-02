@@ -4,6 +4,7 @@ import { motion } from 'motion/react';
 import { Building2, TrendingUp, Users, ArrowRight, Calendar } from 'lucide-react';
 import { useState } from 'react';
 import { AnimatedCounter } from '../components/AnimatedCounter';
+import { localMedia } from '../lib/localMedia';
 
 export function CaseStudiesPage() {
   const [filter, setFilter] = useState('All');
@@ -12,9 +13,9 @@ export function CaseStudiesPage() {
 
   const caseStudies = [
     {
-      title: 'Digital Transformation for National Bank',
+      title: 'Digital Transformation for Commercial Bank of Ethiopia',
       category: 'Banking & Finance',
-      client: 'Major National Bank',
+      client: 'Commercial Bank of Ethiopia',
       challenge: 'Legacy systems and manual processes were hindering operational efficiency and customer experience.',
       solution: 'Implemented comprehensive digital transformation strategy including process automation, customer portal development, and staff training programs.',
       results: [
@@ -23,46 +24,46 @@ export function CaseStudiesPage() {
         '$2.5M annual cost savings',
         'Reduced transaction processing time by 70%'
       ],
-      image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&auto=format',
+      image: localMedia.caseBanking,
       duration: '6 months',
       teamSize: '12 consultants'
     },
     {
       title: 'Market Expansion Strategy',
       category: 'Manufacturing',
-      client: 'Regional Manufacturing Leader',
-      challenge: 'Company sought to expand into new markets but lacked clear strategy and market intelligence.',
-      solution: 'Conducted comprehensive market analysis, developed entry strategies for three target markets, and created implementation roadmap with risk mitigation plans.',
+      client: 'Local Manufacturing Cooperative',
+      challenge: 'The company sought to expand into new markets but lacked clear strategy and market intelligence.',
+      solution: 'Conducted comprehensive market analysis, developed entry strategies for three target markets, and created an implementation roadmap with risk mitigation plans.',
       results: [
-        '$5M revenue growth in first year',
+        '5M Birr revenue growth in first year',
         'Successfully entered 3 new markets',
         '25% increase in market share',
         'Established 15 new distribution partnerships'
       ],
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format',
+      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format",
       duration: '4 months',
       teamSize: '8 consultants'
     },
     {
       title: 'NGO Impact Assessment Program',
       category: 'Non-Profit',
-      client: 'International Development NGO',
-      challenge: 'Organization needed to demonstrate program effectiveness and social impact to secure continued donor funding.',
-      solution: 'Designed comprehensive impact evaluation framework, collected and analyzed data from 500+ beneficiaries, and produced detailed impact report with recommendations.',
+      client: 'Ethiopian Development NGO',
+      challenge: 'The organization needed to demonstrate program effectiveness and social impact to secure continued donor funding.',
+      solution: 'Designed a comprehensive impact evaluation framework, collected and analyzed data from 500+ beneficiaries, and produced a detailed impact report with recommendations.',
       results: [
         '85% program effectiveness rating',
         'Secured $3M in new donor commitments',
         'Identified 15 process improvements',
         'Enhanced monitoring and evaluation systems'
       ],
-      image: 'https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=800&auto=format',
+      image: "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=800&auto=format",
       duration: '5 months',
       teamSize: '6 consultants'
     },
     {
       title: 'Government Ministry Restructuring',
       category: 'Government',
-      client: 'Ministry of Trade and Industry',
+      client: 'Ministry of Trade and Regional Integration',
       challenge: 'Inefficient organizational structure leading to slow decision-making and poor inter-departmental coordination.',
       solution: 'Conducted organizational diagnosis, redesigned departmental structure, clarified roles and responsibilities, and supported change management process.',
       results: [
@@ -71,14 +72,14 @@ export function CaseStudiesPage() {
         'Enhanced service delivery',
         'Increased staff satisfaction by 35%'
       ],
-      image: 'https://images.unsplash.com/photo-1577415124269-fc1140a69e91?w=800&auto=format',
+      image: localMedia.caseGovernment,
       duration: '8 months',
       teamSize: '10 consultants'
     },
     {
       title: 'Tech Startup Business Plan',
       category: 'Technology',
-      client: 'FinTech Startup',
+      client: 'Addis FinTech Startup',
       challenge: 'Startup needed comprehensive business plan to secure Series A funding.',
       solution: 'Developed investor-ready business plan including market analysis, competitive positioning, financial projections, and go-to-market strategy.',
       results: [
@@ -87,14 +88,14 @@ export function CaseStudiesPage() {
         'Clear 3-year growth roadmap',
         'Secured partnerships with 2 major banks'
       ],
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format',
+      image:"https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=800&auto=format",
       duration: '3 months',
       teamSize: '5 consultants'
     },
     {
       title: 'Agricultural Cooperative Development',
       category: 'Non-Profit',
-      client: 'Rural Development Foundation',
+      client: 'Rural Development Foundation Ethiopia',
       challenge: 'Local farmers needed organizational structure and business strategy to improve market access and income.',
       solution: 'Facilitated cooperative formation, developed business model, provided training in governance and financial management, and established market linkages.',
       results: [
@@ -103,7 +104,7 @@ export function CaseStudiesPage() {
         'Direct market access established',
         'Sustainable cooperative operations'
       ],
-      image: 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&auto=format',
+      image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&auto=format",
       duration: '12 months',
       teamSize: '7 consultants'
     },
@@ -125,7 +126,7 @@ export function CaseStudiesPage() {
           >
             <h1 className="text-5xl md:text-6xl font-bold !mb-6">Case Studies</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Real results for real organizations. Explore our portfolio of transformative projects across diverse sectors.
+              Real results for real organizations. Explore our portfolio of transformative projects across Ethiopian sectors.
             </p>
           </motion.div>
         </div>

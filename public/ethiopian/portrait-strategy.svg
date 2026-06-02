@@ -1,0 +1,28 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" rx="40" fill="url(#bg)"/>
+  <circle cx="650" cy="120" r="130" fill="#D4AF37" fill-opacity="0.14"/>
+  <circle cx="110" cy="880" r="210" fill="#FF8C42" fill-opacity="0.10"/>
+  <path d="M0 770C110 720 240 670 400 670C560 670 690 720 800 770V1000H0V770Z" fill="#07111E" fill-opacity="0.52"/>
+
+  <ellipse cx="400" cy="810" rx="180" ry="54" fill="#07111E" fill-opacity="0.35"/>
+  <circle cx="400" cy="265" r="90" fill="#915C39"/>
+  <path d="M315 252C328 202 463 198 486 252C494 271 486 292 481 317H319C312 294 303 272 315 252Z" fill="#172C48"/>
+  <path d="M322 265C310 285 307 319 313 349C319 377 333 400 349 416C354 421 361 424 367 423C374 421 379 415 379 407V358C379 342 369 329 355 324C345 320 338 312 337 302C335 291 337 276 322 265Z" fill="#915C39"/>
+  <path d="M478 265C490 285 493 319 487 349C481 377 467 400 451 416C446 421 439 424 433 423C426 421 421 415 421 407V358C421 342 431 329 445 324C455 320 462 312 463 302C465 291 463 276 478 265Z" fill="#915C39"/>
+  <path d="M348 420C360 375 440 375 452 420L468 646H332L348 420Z" fill="#203655"/>
+  <path d="M354 424H446L456 502H344L354 424Z" fill="#E4C77E"/>
+  <rect x="323" y="476" width="154" height="164" rx="28" fill="#F0F4FF" fill-opacity="0.12"/>
+  <path d="M340 514H460" stroke="#FFF4DD" stroke-opacity="0.55" stroke-width="10" stroke-linecap="round"/>
+  <path d="M340 554H430" stroke="#FFF4DD" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
+  <path d="M340 594H450" stroke="#FFF4DD" stroke-opacity="0.25" stroke-width="10" stroke-linecap="round"/>
+  <path d="M350 185L400 150L450 185" stroke="#E8C86A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="387" y="150" width="26" height="44" rx="10" fill="#E8C86A"/>
+  <path d="M381 198C391 208 409 208 419 198" stroke="#FFF4DD" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="60" x2="740" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1729"/>
+      <stop offset="0.55" stop-color="#1D3557"/>
+      <stop offset="1" stop-color="#09101D"/>
+    </linearGradient>
+  </defs>
+</svg>

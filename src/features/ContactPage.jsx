@@ -39,7 +39,7 @@ export function ContactPage() {
       country: 'Ethiopia',
       address: 'Addis Ababa, Ethiopia',
       phone: '+251930296559',
-      email: 'addis@gmzconsulting.com',
+      email: 'gmzprojectbusinessconsulting@gmail.com',
       isHeadquarters: true,
     }
   
@@ -89,7 +89,7 @@ export function ContactPage() {
                         onChange={handleChange}
                         required
                         className="w-full !px-4 !py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37] transition-colors"
-                        placeholder="John Doe"
+                        placeholder="full name"
                       />
                     </div>
                     <div>
@@ -103,7 +103,7 @@ export function ContactPage() {
                         onChange={handleChange}
                         required
                         className="w-full !px-4 !py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37] transition-colors"
-                        placeholder="john@example.com"
+                        placeholder="example@gmail.com"
                       />
                     </div>
                   </div>
@@ -119,7 +119,7 @@ export function ContactPage() {
                         value={formData.phone}
                         onChange={handleChange}
                         className="w-full !px-4 !py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37] transition-colors"
-                        placeholder="+251930296559"
+                        placeholder="+251*********"
                       />
                     </div>
                     <div>
@@ -132,7 +132,7 @@ export function ContactPage() {
                         value={formData.company}
                         onChange={handleChange}
                         className="w-full !px-4 !py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:border-[#d4af37] transition-colors"
-                        placeholder="Your Company"
+                        placeholder="Your Organization"
                       />
                     </div>
                   </div>
@@ -290,7 +290,7 @@ export function ContactPage() {
               Our Offices
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl !mx-auto">
-             currently, we have offices in Addis Ababa, Ethiopia, Contact us to find out more about our local teams and how they can support your organization.
+             Currently, we have offices in Addis Ababa, Ethiopia. Contact us to find out more about our local team and how they can support your organization.
             </p>
           </motion.div>
 
