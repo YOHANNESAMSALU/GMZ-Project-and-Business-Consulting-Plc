@@ -2,11 +2,58 @@
 import { motion } from 'motion/react';
 import { ArrowRight, Target, TrendingUp, Users, Award, BarChart3, Shield, ChevronDown, CheckCircle2, Quote, Calendar } from 'lucide-react';
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatedCounter } from '../components/AnimatedCounter';
+import RotatingCarousel from '../components/RotatingCarousel';
 import { localMedia } from '../lib/localMedia';
 export function HomePage() {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
+  const trustedSectionRef = useRef(null);
+
+  const scrollToTrustedSection = () => {
+    trustedSectionRef.current?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    });
+  };
+
+ const heroSlides = [
+  {
+    image:
+      "https://images.unsplash.com/photo-1552664730-d307ca884978",
+    title: "Business Consulting",
+    description:
+      "Helping organizations achieve sustainable growth.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+    title: "Research & Analytics",
+    description:
+      "Data-driven insights for smarter decisions.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+    title: "Strategic Planning",
+    description:
+      "Transforming vision into measurable outcomes.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1517048676732-d65bc937f952",
+    title: "NGO Capacity Building",
+    description:
+      "Empowering organizations through expert guidance.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1556761175-b413da4baf72",
+    title: "Project Management",
+    description:
+      "Delivering successful projects on time and budget.",
+  },
+];
 
   const services = [
     {
@@ -134,6 +181,41 @@ export function HomePage() {
     return () => clearInterval(interval);
   }, []);
 
+  const titleWords = [
+  "Transform",
+  "Your",
+  "Business",
+  "Vision",
+  "Into",
+  "Reality",
+];
+
+const containerVariants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.12,
+      delayChildren: 0.2,
+    },
+  },
+};
+
+const wordVariants = {
+  hidden: {
+    opacity: 0,
+    y: 40,
+    filter: "blur(8px)",
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    filter: "blur(0px)",
+    transition: {
+      duration: 0.7,
+      ease: "easeOut",
+    },
+  },
+};
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -150,12 +232,58 @@ export function HomePage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <h1 className="text-4xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white !mb-6 leading-tight">
-                Transform Your
-                <span className="text-[#d4af37] block">Business Vision</span>
-                Into Reality
-              </h1>
-              <p className="text-base sm:text-lg md:text-xl text-gray-300 !mb-8 leading-relaxed max-w-2xl">
+     <motion.h1
+  variants={containerVariants}
+  initial="hidden"
+  animate="visible"
+  className="text-4xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white !mb-6 leading-tight"
+>
+  <div className="flex flex-wrap gap-x-4">
+    {titleWords.slice(0, 2).map((word) => (
+      <motion.span
+        key={word}
+        variants={wordVariants}
+        className="inline-block"
+      >
+        {word}
+      </motion.span>
+    ))}
+  </div>
+
+  <div className="overflow-hidden">
+  <motion.span
+  variants={wordVariants}
+  className="text-[#d4af37] block"
+  animate={{
+    textShadow: [
+      "0 0 0px rgba(212,175,55,0)",
+      "0 0 25px rgba(212,175,55,0.8)",
+      "0 0 0px rgba(212,175,55,0)",
+    ],
+  }}
+  transition={{
+    duration: 3,
+    repeat: Infinity,
+    repeatDelay: 2,
+  }}
+>
+  Business Vision
+</motion.span>
+  </div>
+
+  <div className="flex flex-wrap gap-x-4">
+    {titleWords.slice(4).map((word) => (
+      <motion.span
+        key={word}
+        variants={wordVariants}
+        className="inline-block"
+      >
+        {word}
+      </motion.span>
+    ))}
+  </div>
+</motion.h1>
+              <p className="text-base sm:text-lg md:text-xl text-gray-300 !mb-8 !mr-2 leading-relaxed max-w-2xl">
                 Strategic consulting excellence for Ethiopian NGOs, government organizations, and private enterprises.
                 We deliver sustainable growth through data-driven insights and innovative solutions.
               </p>
@@ -191,31 +319,29 @@ export function HomePage() {
               </div>
             </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              className="relative hidden lg:block"
-            >
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-[#d4af37]/20 to-transparent rounded-3xl blur-2xl"></div>
-                <img
-                  src={localMedia.homeHero}
-                  alt="Ethiopian consulting team"
-                  className="relative rounded-3xl shadow-2xl"
-                />
-              </div>
-            </motion.div>
+       <motion.div
+  initial={{ opacity: 0, x: 50 }}
+  animate={{ opacity: 1, x: 0 }}
+  transition={{ duration: 0.8 }}
+  className="flex justify-center items-center !mt-10 lg:!mt-0"
+>
+  <RotatingCarousel slides={heroSlides} />
+</motion.div>
           </div>
         </div>
 
-        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <button
+          type="button"
+          onClick={scrollToTrustedSection}
+          aria-label="Scroll to next section"
+          className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"
+        >
           <ChevronDown className="w-8 h-8 text-white/50" />
-        </div>
+        </button>
       </section>
 
       {/* Trusted Partners */}
-      <section className="!py-16 bg-white border-b">
+      <section ref={trustedSectionRef} className="!py-16 bg-white border-b">
         <div className="container !mx-auto !px-4 max-w-7xl">
           <h3 className="text-center text-sm uppercase tracking-wider text-gray-500 !mb-8">
             Trusted by Leading Ethiopian Organizations

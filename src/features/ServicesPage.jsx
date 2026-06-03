@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Target, TrendingUp, Users, BarChart3, Shield, Award, FileText, Building2, CheckCircle2, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import { useState } from 'react';
+import { AnimatedHeroHeading } from '../components/AnimatedHeroHeading';
 
 export function ServicesPage() {
   const [expandedFaq, setExpandedFaq] = useState(null);
@@ -195,7 +196,11 @@ export function ServicesPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Our Services</h1>
+            <AnimatedHeroHeading
+              lines={['Our Services']}
+              className="text-5xl md:text-6xl font-bold !mb-6 text-white"
+              lineClassName="flex flex-wrap justify-center gap-x-4"
+            />
             <p className="text-xl text-gray-300 leading-relaxed">
               Comprehensive consulting solutions designed to drive organizational excellence and sustainable growth across Ethiopia
             </p>

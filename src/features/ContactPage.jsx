@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Phone, Mail, MapPin, Clock, Send, Linkedin, Twitter, Facebook } from 'lucide-react';
 import { useState } from 'react';
 import dynamic from "next/dynamic";
+import { AnimatedHeroHeading } from '../components/AnimatedHeroHeading';
 
 const AddisMap = dynamic(
   () => import("../components/AddisMap"),
@@ -55,7 +56,11 @@ export function ContactPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold !mb-6">Get In Touch</h1>
+            <AnimatedHeroHeading
+              lines={['Get In Touch']}
+              className="text-4xl sm:text-5xl md:text-6xl font-bold !mb-6 text-white"
+              lineClassName="flex flex-wrap justify-center gap-x-4"
+            />
             <p className="text-base sm:text-lg md:text-xl text-gray-300 leading-relaxed max-w-3xl !mx-auto">
               Ready to transform your organization? Let's start a conversation about your strategic goals and how we can help you achieve them.
             </p>

@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Target, Users, Award, TrendingUp, Globe, Heart, Briefcase, GraduationCap } from 'lucide-react';
 import {AnimatedCounter} from '../components/AnimatedCounter';
 import { localMedia } from '../lib/localMedia';
+import { AnimatedHeroHeading } from '../components/AnimatedHeroHeading';
 
 export function AboutPage() {
   const values = [
@@ -81,7 +82,11 @@ export function AboutPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold !mb-6">About GMZ Consulting</h1>
+            <AnimatedHeroHeading
+              lines={['About GMZ Consulting']}
+              className="text-5xl md:text-6xl font-bold !mb-6 text-white"
+              lineClassName="flex flex-wrap justify-center gap-x-4"
+            />
             <p className="text-xl text-gray-300 leading-relaxed">
               For over 15 years, we've been partnering with Ethiopian organizations to unlock their full potential through strategic excellence and practical solutions.
             </p>

@@ -4,6 +4,7 @@ import { motion } from 'motion/react';
 import { Calendar, User, ArrowRight, Search, Tag } from 'lucide-react';
 import { useState } from 'react';
 import { localMedia } from '../lib/localMedia';
+import { AnimatedHeroHeading } from '../components/AnimatedHeroHeading';
 
 export function BlogPage() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -122,7 +123,11 @@ export function BlogPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Insights & Articles</h1>
+            <AnimatedHeroHeading
+              lines={['Insights & Articles']}
+              className="text-5xl md:text-6xl font-bold !mb-6 text-white"
+              lineClassName="flex flex-wrap justify-center gap-x-4"
+            />
             <p className="text-xl text-gray-300 leading-relaxed">
               Expert perspectives on Ethiopian business strategy, organizational development, and market trends
             </p>

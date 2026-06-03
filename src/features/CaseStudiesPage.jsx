@@ -5,6 +5,7 @@ import { Building2, TrendingUp, Users, ArrowRight, Calendar } from 'lucide-react
 import { useState } from 'react';
 import { AnimatedCounter } from '../components/AnimatedCounter';
 import { localMedia } from '../lib/localMedia';
+import { AnimatedHeroHeading } from '../components/AnimatedHeroHeading';
 
 export function CaseStudiesPage() {
   const [filter, setFilter] = useState('All');
@@ -124,7 +125,11 @@ export function CaseStudiesPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Case Studies</h1>
+            <AnimatedHeroHeading
+              lines={['Case Studies']}
+              className="text-5xl md:text-6xl font-bold !mb-6 text-white"
+              lineClassName="flex flex-wrap justify-center gap-x-4"
+            />
             <p className="text-xl text-gray-300 leading-relaxed">
               Real results for real organizations. Explore our portfolio of transformative projects across Ethiopian sectors.
             </p>

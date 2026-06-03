@@ -2,6 +2,7 @@
 import { motion } from 'motion/react';
 import { Briefcase, MapPin, Clock, ArrowRight, Heart, Users, TrendingUp, Award, GraduationCap, Globe } from 'lucide-react';
 import { localMedia } from '../lib/localMedia';
+import { AnimatedHeroHeading } from '../components/AnimatedHeroHeading';
 
 export function CareersPage() {
   const benefits = [
@@ -144,7 +145,11 @@ export function CareersPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center max-w-4xl !mx-auto"
           >
-            <h1 className="text-5xl md:text-6xl font-bold !mb-6">Join Our Team</h1>
+            <AnimatedHeroHeading
+              lines={['Join Our Team']}
+              className="text-5xl md:text-6xl font-bold !mb-6 text-white"
+              lineClassName="flex flex-wrap justify-center gap-x-4"
+            />
             <p className="text-xl text-gray-300 leading-relaxed">
               Build your career with one of Ethiopia's leading strategic consulting firms. Make an impact while developing your expertise.
             </p>
