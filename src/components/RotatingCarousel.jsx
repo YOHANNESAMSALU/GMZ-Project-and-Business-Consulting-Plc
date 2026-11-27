@@ -1,15 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { memo, useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
 
-export default function RotatingCarousel({
+const RotatingCarousel = memo(function RotatingCarousel({
   slides,
   autoPlay = true,
   interval = 5500,
 }) {
   const [rotation, setRotation] = useState(0);
   const [isInteracting, setIsInteracting] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const [layout, setLayout] = useState({
     size: 650,
     cardWidth: 340,
@@ -18,12 +20,31 @@ export default function RotatingCarousel({
     glowSize: 384,
   });
   const containerRef = useRef(null);
+  const frameRef = useRef(null);
+  const lastWheelRef = useRef(-Infinity);
   const interactionRef = useRef({
     active: false,
     pointerId: null,
     startX: 0,
     startRotation: 0,
   });
+
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const updateMotionPreference = () => setPrefersReducedMotion(media.matches);
+    updateMotionPreference();
+    media.addEventListener("change", updateMotionPreference);
+    return () => media.removeEventListener("change", updateMotionPreference);
+  }, []);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsVisible(entry.isIntersecting),
+      { threshold: 0.05 },
+    );
+    if (containerRef.current) observer.observe(containerRef.current);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const updateLayout = () => {
@@ -47,19 +68,46 @@ export default function RotatingCarousel({
   }, []);
 
   useEffect(() => {
-    if (!autoPlay || slides.length <= 1 || isInteracting) return;
+    if (!autoPlay || slides.length <= 1 || isInteracting || !isVisible || prefersReducedMotion) return;
 
     const timer = setInterval(() => {
       setRotation((prev) => prev - 360 / slides.length);
     }, interval);
 
     return () => clearInterval(timer);
-  }, [slides.length, autoPlay, interval, isInteracting]);
+  }, [slides.length, autoPlay, interval, isInteracting, isVisible, prefersReducedMotion]);
+
+  useEffect(() => () => cancelAnimationFrame(frameRef.current), []);
 
   const angleStep = 360 / slides.length;
   const rotateBy = (direction = 1) => {
     setRotation((prev) => prev + direction * angleStep);
   };
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container || slides.length <= 1) return;
+
+    const handleWheel = (event) => {
+      const horizontalDelta =
+        Math.abs(event.deltaX) > Math.abs(event.deltaY)
+          ? event.deltaX
+          : event.shiftKey
+            ? event.deltaY
+            : 0;
+
+      if (!horizontalDelta) return;
+
+      event.preventDefault();
+      const now = performance.now();
+      if (now - lastWheelRef.current < 350) return;
+      lastWheelRef.current = now;
+      setRotation((prev) => prev + (horizontalDelta > 0 ? 1 : -1) * 360 / slides.length);
+    };
+
+    container.addEventListener("wheel", handleWheel, { passive: false });
+    return () => container.removeEventListener("wheel", handleWheel);
+  }, [slides.length]);
 
   const handlePointerDown = (event) => {
     if (event.button !== 0) return;
@@ -81,29 +129,17 @@ export default function RotatingCarousel({
     if (!interactionRef.current.active) return;
 
     const deltaX = event.clientX - interactionRef.current.startX;
-    setRotation(interactionRef.current.startRotation + deltaX * 0.35);
-  };
-
-  const handleWheel = (event) => {
-    const horizontalDelta =
-      Math.abs(event.deltaX) > Math.abs(event.deltaY)
-        ? event.deltaX
-        : event.shiftKey
-          ? event.deltaY
-          : 0;
-
-    if (!horizontalDelta) return;
-
-    event.preventDefault();
-
-    if (horizontalDelta > 0) {
-      rotateBy(1);
-    } else {
-      rotateBy(-1);
-    }
+    const nextRotation = interactionRef.current.startRotation + deltaX * 0.35;
+    if (frameRef.current) cancelAnimationFrame(frameRef.current);
+    frameRef.current = requestAnimationFrame(() => {
+      setRotation(nextRotation);
+      frameRef.current = null;
+    });
   };
 
   const endInteraction = () => {
+    if (frameRef.current) cancelAnimationFrame(frameRef.current);
+    frameRef.current = null;
     interactionRef.current.active = false;
     interactionRef.current.pointerId = null;
     setIsInteracting(false);
@@ -112,7 +148,6 @@ export default function RotatingCarousel({
   return (
     <div
       ref={containerRef}
-      onWheel={handleWheel}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={endInteraction}
@@ -131,14 +166,14 @@ export default function RotatingCarousel({
       "
       style={{
         perspective: "1800px",
-        touchAction: "none",
+        touchAction: "pan-y",
         width: `${layout.size}px`,
         height: `${layout.size}px`,
       }}
     >
       {/* Glow */}
       <div
-        className="absolute bg-[#d4af37]/20 rounded-full blur-3xl"
+        className="absolute bg-[#d4af37]/15 rounded-full blur-xl"
         style={{
           width: `${layout.glowSize}px`,
           height: `${layout.glowSize}px`,
@@ -151,7 +186,7 @@ export default function RotatingCarousel({
           rotateY: rotation,
         }}
         transition={{
-          duration: isInteracting ? 0.12 : 1.4,
+          duration: prefersReducedMotion ? 0 : isInteracting ? 0.12 : 1.4,
           ease: "easeInOut",
         }}
         className="relative w-full h-full"
@@ -177,10 +212,7 @@ export default function RotatingCarousel({
                 transformStyle: "preserve-3d",
               }}
             >
-              <motion.div
-                whileHover={{
-                  scale: 1.05,
-                }}
+              <div
                 className="
                   relative
                   w-full
@@ -197,6 +229,11 @@ export default function RotatingCarousel({
                 <img
                   src={slide.image}
                   alt={slide.title}
+                  width="800"
+                  height="1050"
+                  decoding="async"
+                  loading={index === 0 ? "eager" : "lazy"}
+                  fetchPriority={index === 0 ? "high" : "low"}
                   className="
                     absolute
                     inset-0
@@ -225,7 +262,7 @@ export default function RotatingCarousel({
                     {slide.description}
                   </p>
                 </div>
-              </motion.div>
+              </div>
             </div>
           );
         })}
@@ -292,4 +329,6 @@ export default function RotatingCarousel({
       </button>
     </div>
   );
-}
+});
+
+export default RotatingCarousel;

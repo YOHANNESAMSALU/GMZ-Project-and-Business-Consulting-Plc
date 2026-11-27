@@ -6,6 +6,44 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatedCounter } from '../components/AnimatedCounter';
 import RotatingCarousel from '../components/RotatingCarousel';
 import { localMedia } from '../lib/localMedia';
+const heroSlides = [
+  {
+    image:
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=1050&fit=crop&auto=format&q=70",
+    title: "Business Consulting",
+    description:
+      "Helping organizations achieve sustainable growth.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=1050&fit=crop&auto=format&q=70",
+    title: "Research & Analytics",
+    description:
+      "Data-driven insights for smarter decisions.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=1050&fit=crop&auto=format&q=70",
+    title: "Strategic Planning",
+    description:
+      "Transforming vision into measurable outcomes.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800&h=1050&fit=crop&auto=format&q=70",
+    title: "NGO Capacity Building",
+    description:
+      "Empowering organizations through expert guidance.",
+  },
+  {
+    image:
+      "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&h=1050&fit=crop&auto=format&q=70",
+    title: "Project Management",
+    description:
+      "Delivering successful projects on time and budget.",
+  },
+];
+
 export function HomePage() {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
   const trustedSectionRef = useRef(null);
@@ -16,44 +54,6 @@ export function HomePage() {
       block: 'start',
     });
   };
-
- const heroSlides = [
-  {
-    image:
-      "https://images.unsplash.com/photo-1552664730-d307ca884978",
-    title: "Business Consulting",
-    description:
-      "Helping organizations achieve sustainable growth.",
-  },
-  {
-    image:
-      "https://images.unsplash.com/photo-1521791136064-7986c2920216",
-    title: "Research & Analytics",
-    description:
-      "Data-driven insights for smarter decisions.",
-  },
-  {
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
-    title: "Strategic Planning",
-    description:
-      "Transforming vision into measurable outcomes.",
-  },
-  {
-    image:
-      "https://images.unsplash.com/photo-1517048676732-d65bc937f952",
-    title: "NGO Capacity Building",
-    description:
-      "Empowering organizations through expert guidance.",
-  },
-  {
-    image:
-      "https://images.unsplash.com/photo-1556761175-b413da4baf72",
-    title: "Project Management",
-    description:
-      "Delivering successful projects on time and budget.",
-  },
-];
 
   const services = [
     {
@@ -221,8 +221,8 @@ const wordVariants = {
       {/* Hero Section */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-gradient-to-br from-[#0f1729] via-[#1a1f36] to-[#0f1729]">
         <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-20 left-20 w-96 h-96 bg-[#d4af37] rounded-full blur-3xl animate-pulse"></div>
-          <div className="absolute bottom-20 right-20 w-96 h-96 bg-blue-500 rounded-full blur-3xl animate-pulse delay-1000"></div>
+          <div className="absolute top-20 left-20 w-96 h-96 bg-[#d4af37] rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 right-20 w-96 h-96 bg-blue-500 rounded-full blur-3xl"></div>
         </div>
 
         <div className="container !mx-auto !px-4 max-w-7xl relative z-10">
@@ -254,18 +254,6 @@ const wordVariants = {
   <motion.span
   variants={wordVariants}
   className="text-[#d4af37] block"
-  animate={{
-    textShadow: [
-      "0 0 0px rgba(212,175,55,0)",
-      "0 0 25px rgba(212,175,55,0.8)",
-      "0 0 0px rgba(212,175,55,0)",
-    ],
-  }}
-  transition={{
-    duration: 3,
-    repeat: Infinity,
-    repeatDelay: 2,
-  }}
 >
   Business Vision
 </motion.span>
@@ -447,6 +435,8 @@ const wordVariants = {
               <img
                 src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&auto=format&fit=crop&q=80"
                 alt="Ethiopian team collaboration"
+                loading="lazy"
+                decoding="async"
                 className="rounded-3xl shadow-2xl"
               />
             </motion.div>
@@ -485,6 +475,8 @@ const wordVariants = {
                   <img
                     src={study.image}
                     alt={study.title}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0f1729] via-[#0f1729]/50 to-transparent"></div>
@@ -642,6 +634,8 @@ const wordVariants = {
                     <img
                       src={post.image}
                       alt={post.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4">

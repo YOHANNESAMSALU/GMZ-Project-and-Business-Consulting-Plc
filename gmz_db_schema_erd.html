@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GMZ Database Schema ER Diagram</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111827;
+      line-height: 1.45;
+      margin: 40px;
+      background: #ffffff;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #d1d5db;
+      padding-bottom: 4px;
+    }
+    h3 {
+      font-size: 14px;
+      margin: 18px 0 6px;
+    }
+    .meta {
+      color: #374151;
+      font-size: 12px;
+      margin-bottom: 18px;
+    }
+    pre {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 14px 16px;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-size: 12px;
+      margin: 10px 0 18px;
+    }
+    ul {
+      margin-top: 6px;
+    }
+    .note {
+      font-size: 12px;
+      color: #374151;
+    }
+  </style>
+</head>
+<body>
+  <h1>GMZ Database Schema ER Diagram</h1>
+  <div class="meta">Clean text layout for Modelio</div>
+
+  <h2>Entities</h2>
+
+  <h3>services</h3>
+  <pre>id INT PK
+slug VARCHAR(150)
+title VARCHAR(255)
+short_description VARCHAR(500)
+long_description TEXT
+icon_key VARCHAR(100)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>service_process_steps</h3>
+  <pre>id INT PK
+service_id INT FK
+step_order INT
+step_text VARCHAR(500)
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>service_benefits</h3>
+  <pre>id INT PK
+service_id INT FK
+benefit_order INT
+benefit_text VARCHAR(500)
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>faqs</h3>
+  <pre>id INT PK
+question VARCHAR(500)
+answer TEXT
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>partner_organizations</h3>
+  <pre>id INT PK
+name VARCHAR(255)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>home_hero_slides</h3>
+  <pre>id INT PK
+image_url VARCHAR(500)
+title VARCHAR(255)
+description VARCHAR(500)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>home_stats</h3>
+  <pre>id INT PK
+value_text VARCHAR(50)
+label VARCHAR(255)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>process_steps</h3>
+  <pre>id INT PK
+page_context VARCHAR(50)
+step_order INT
+title VARCHAR(255)
+description VARCHAR(500)
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>testimonials</h3>
+  <pre>id INT PK
+quote TEXT
+author_name VARCHAR(255)
+author_position VARCHAR(255)
+rating TINYINT
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>blog_categories</h3>
+  <pre>id INT PK
+name VARCHAR(100)
+slug VARCHAR(150)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>blog_posts</h3>
+  <pre>id INT PK
+category_id INT FK
+title VARCHAR(255)
+excerpt VARCHAR(1000)
+content LONGTEXT
+author_name VARCHAR(255)
+image_url VARCHAR(500)
+published_date DATE
+read_time_text VARCHAR(50)
+featured BOOLEAN
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>core_values</h3>
+  <pre>id INT PK
+section_context VARCHAR(50)
+title VARCHAR(100)
+description VARCHAR(500)
+icon_key VARCHAR(100)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>team_members</h3>
+  <pre>id INT PK
+name VARCHAR(255)
+position VARCHAR(255)
+bio VARCHAR(500)
+image_url VARCHAR(500)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>company_timeline</h3>
+  <pre>id INT PK
+year YEAR
+event VARCHAR(500)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>achievements</h3>
+  <pre>id INT PK
+section_context VARCHAR(50)
+value_text VARCHAR(50)
+label VARCHAR(255)
+icon_key VARCHAR(100)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>career_benefits</h3>
+  <pre>id INT PK
+title VARCHAR(255)
+description VARCHAR(500)
+icon_key VARCHAR(100)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>job_positions</h3>
+  <pre>id INT PK
+title VARCHAR(255)
+department VARCHAR(255)
+location VARCHAR(255)
+employment_type VARCHAR(50)
+experience_level VARCHAR(50)
+description TEXT
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>job_position_requirements</h3>
+  <pre>id INT PK
+job_position_id INT FK
+requirement_order INT
+requirement_text VARCHAR(500)
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>contact_offices</h3>
+  <pre>id INT PK
+city VARCHAR(100)
+country VARCHAR(100)
+address VARCHAR(255)
+phone VARCHAR(30)
+email VARCHAR(255)
+headquarters_flag BOOLEAN
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>contact_submissions</h3>
+  <pre>id INT PK
+name VARCHAR(255)
+email VARCHAR(255)
+phone VARCHAR(30)
+company VARCHAR(255)
+service_interest VARCHAR(100)
+message TEXT
+status VARCHAR(50)
+submitted_at DATETIME
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>case_study_categories</h3>
+  <pre>id INT PK
+name VARCHAR(100)
+slug VARCHAR(150)
+display_order INT
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>case_studies</h3>
+  <pre>id INT PK
+category_id INT FK
+title VARCHAR(255)
+client_name VARCHAR(255)
+challenge TEXT
+solution TEXT
+image_url VARCHAR(500)
+duration_text VARCHAR(50)
+team_size_text VARCHAR(50)
+result_summary VARCHAR(255)
+featured BOOLEAN
+active BOOLEAN
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h3>case_study_results</h3>
+  <pre>id INT PK
+case_study_id INT FK
+result_order INT
+result_text VARCHAR(500)
+created_at DATETIME
+updated_at DATETIME</pre>
+
+  <h2>Relationships</h2>
+  <pre>services 1 --- * service_process_steps
+services 1 --- * service_benefits
+
+blog_categories 1 --- * blog_posts
+
+job_positions 1 --- * job_position_requirements
+
+case_study_categories 1 --- * case_studies
+case_studies 1 --- * case_study_results</pre>
+
+  <h2>UI-Only Arrays</h2>
+  <pre>titleWords
+categories in Blog and Case Studies if not editable
+stats, partners, processSteps if hardcoded
+formData because it is client-side state</pre>
+
+  <p class="note">This document is intended as a clean ERD reference for manual modeling in Modelio.</p>
+</body>
+</html>
